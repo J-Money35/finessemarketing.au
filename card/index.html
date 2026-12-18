@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Finesse Marketing | Your first move</title>
+<meta name="description" content="Three quick questions, one clear next move for your marketing, and a free consultation with John Hewitt in Toowoomba.">
+<meta name="theme-color" content="#000000">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../favicon.ico?v=20261123" sizes="any">
+<link rel="icon" href="../favicon.svg?v=20261123" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png?v=20261123">
+<link rel="preload" href="../fonts/outfit-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/ibm-plex-sans-wght.woff2" as="font" type="font/woff2" crossorigin>
+<!-- FM card page 1.0 (backlog 2047, 18-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
+     repo J-Money35/finessemarketing.au as /card/index.html. The holding page, its footer and privacy page are separate files. -->
+<style>
+@font-face { font-family: "Outfit"; src: url("../fonts/outfit-wght.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans"; src: url("../fonts/ibm-plex-sans-wght.woff2") format("woff2"); font-weight: 100 700; font-display: swap; }
+:root {
+  --black: #000000; --ink: #121212; --charcoal: #3B3B3A; --paper: #F5F2EE; --orange: #ED741A;
+  --soft: #CFCAC3; --muted: #A9A49D; --line: #2A2A29; --panel: #0D0D0D; --err: #FF9C8A;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { background: var(--black); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column;
+  background: var(--black); color: var(--paper);
+  font-family: "IBM Plex Sans", "Segoe UI", Arial, sans-serif; font-size: 1.0625rem; line-height: 1.6;
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+main { flex: 1; width: 100%; max-width: 40rem; margin: 0 auto; padding: 1.25rem 1.25rem 2.5rem; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.6rem; }
+.logo { display: block; width: min(56vw, 14rem); height: auto; }
+.signal { width: 2.75rem; height: 2.75rem; flex: none; }
+.signal circle { fill: none; stroke: var(--charcoal); stroke-width: 2; transition: stroke .24s ease; }
+.signal circle.on { stroke: var(--orange); }
+.signal .core { fill: var(--charcoal); stroke: none; transform-origin: 26px 26px; transition: fill .24s ease, transform .24s ease; }
+.signal .core.on { fill: var(--orange); transform: scale(1.35); }
+.kicker { font-family: "Outfit", Arial, sans-serif; font-weight: 500; font-size: 0.8125rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--orange); margin: 0 0 0.85rem; }
+h1, h2 { font-family: "Outfit", Arial, sans-serif; letter-spacing: -0.02em; text-wrap: balance; }
+h1 { font-weight: 700; font-size: clamp(2rem, 8vw, 3.4rem); line-height: 1.04; margin: 0 0 0.9rem; }
+h1 .dot, h2 .dot { color: var(--orange); }
+h2 { font-weight: 600; font-size: clamp(1.4rem, 5.6vw, 2rem); line-height: 1.15; margin: 0 0 1rem; }
+p { margin: 0 0 1rem; color: var(--soft); }
+p strong { color: var(--paper); font-weight: 600; }
+.lede { font-size: 1.0625rem; max-width: 34rem; margin-bottom: 0.5rem; }
+.meta { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; margin: 0.75rem 0 0; padding: 0; list-style: none; color: var(--muted); font-size: 0.9375rem; }
+.meta li::before { content: ""; display: inline-block; width: 0.45rem; height: 0.45rem; border-radius: 50%; background: var(--orange); margin-right: 0.5rem; vertical-align: 0.1rem; }
+.step { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); scroll-margin-top: 0.75rem; }
+.count { font-family: "Outfit", Arial, sans-serif; font-size: 0.875rem; color: var(--muted); margin: 0 0 0.5rem; }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+legend { padding: 0; }
+.opts { display: grid; gap: 0.6rem; }
+@media (min-width: 34rem) { .opts.two { grid-template-columns: 1fr 1fr; } }
+.opt { position: relative; display: block; }
+.opt input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.opt span {
+  display: flex; align-items: center; gap: 0.8rem; min-height: 3rem; padding: 0.7rem 1rem; border-radius: 0.85rem;
+  border: 1px solid var(--charcoal); background: var(--panel); color: var(--paper); cursor: pointer; font-size: 1.0625rem; line-height: 1.3;
+  transition: border-color .15s ease, background .15s ease;
+}
+.opt span::before { content: ""; width: 1.05rem; height: 1.05rem; flex: none; border-radius: 50%; border: 2px solid var(--muted); transition: border-color .15s ease, box-shadow .15s ease; }
+.opt.check span::before { border-radius: 0.3rem; }
+.opt input:checked + span { border-color: var(--orange); background: #1A120B; }
+.opt input:checked + span::before { border-color: var(--orange); box-shadow: inset 0 0 0 0.24rem var(--panel), inset 0 0 0 0.6rem var(--orange); }
+.opt input:focus-visible + span { outline: 3px solid var(--orange); outline-offset: 3px; }
+@media (hover: hover) { .opt span:hover { border-color: var(--soft); } }
+.hint { font-size: 0.9375rem; color: var(--muted); margin: -0.5rem 0 1rem; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; margin-top: 1.5rem; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 3.25rem; padding: 0.8rem 1.5rem;
+  border-radius: 999px; border: 1px solid var(--orange); background: var(--orange); color: var(--ink);
+  font-family: "Outfit", Arial, sans-serif; font-weight: 600; font-size: 1.0625rem; cursor: pointer; text-decoration: none;
+}
+.btn[disabled] { opacity: 0.55; cursor: progress; }
+.btn.ghost { background: transparent; color: var(--paper); border-color: var(--charcoal); font-weight: 500; }
+.btn.ghost:hover { border-color: var(--orange); }
+.link { background: none; border: 0; padding: 0.5rem 0; color: var(--soft); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; min-height: 2.75rem; }
+.btn:focus-visible, .link:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--paper); outline-offset: 3px; }
+.result-card { border: 1px solid var(--orange); border-radius: 1.1rem; padding: 1.4rem 1.25rem 1.25rem; background: linear-gradient(180deg, #170F08 0%, var(--panel) 70%); }
+.result-card .caption { font-size: 0.875rem; color: var(--muted); margin: 0 0 1rem; }
+.result-card h3 { font-family: "Outfit", Arial, sans-serif; font-weight: 600; font-size: 1.375rem; line-height: 1.25; margin: 0 0 0.75rem; color: var(--paper); }
+.result-card .label { font-family: "Outfit", Arial, sans-serif; font-size: 0.8125rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--orange); margin: 1.1rem 0 0.3rem; }
+.result-card p { margin-bottom: 0.5rem; }
+.offer { margin-top: 1.75rem; }
+.field { margin: 0 0 1.15rem; }
+.field label, .field .q { display: block; font-weight: 600; color: var(--paper); margin-bottom: 0.4rem; font-size: 1rem; }
+.field .opt-label { font-weight: 400; color: var(--muted); }
+input[type=text], input[type=email], input[type=tel], input[type=url], textarea {
+  width: 100%; min-height: 3.1rem; padding: 0.75rem 0.9rem; border-radius: 0.7rem; border: 1px solid var(--charcoal);
+  background: var(--panel); color: var(--paper); font: inherit; font-size: 1.0625rem;
+}
+textarea { min-height: 6.5rem; resize: vertical; }
+input[aria-invalid=true], textarea[aria-invalid=true] { border-color: var(--err); }
+.err { color: var(--err); font-size: 0.9375rem; margin: 0.4rem 0 0; }
+.err[hidden] { display: none; }
+.summary { border: 1px solid var(--err); border-radius: 0.8rem; padding: 0.9rem 1rem; margin: 0 0 1.25rem; color: var(--paper); }
+.summary:focus { outline: 3px solid var(--err); outline-offset: 3px; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.notice { font-size: 0.9375rem; color: var(--muted); }
+.notice a, footer a, .direct a { color: var(--paper); text-underline-offset: 3px; }
+.done { border: 1px solid var(--orange); border-radius: 1.1rem; padding: 1.5rem 1.25rem; }
+.ref { font-family: "Outfit", Arial, sans-serif; font-weight: 600; color: var(--orange); letter-spacing: 0.04em; }
+.direct { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9375rem; }
+.direct p { color: var(--muted); }
+.direct .row { margin-top: 0.75rem; }
+.ts { min-height: 4.5rem; margin: 0.25rem 0 1rem; }
+.fade { animation: fade .2s ease both; }
+@keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+footer { width: 100%; max-width: 40rem; margin: 0 auto; padding: 1.5rem 1.25rem 2rem; border-top: 1px solid var(--charcoal); color: var(--muted); font-size: 0.8125rem; line-height: 1.55; }
+footer p { color: var(--muted); margin: 0 0 0.5rem; }
+.sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+@media (min-width: 48rem) { main { padding-top: 3.5rem; } .top { margin-bottom: 3rem; } }
+/* Design options (library only): ?look=paper or ?look=signal works on a local preview, never on finessemarketing.au. */
+body.look-paper { --black: #F5F2EE; --paper: #121212; --soft: #3B3B3A; --muted: #6B6862; --panel: #FFFFFF; --line: #DDD8D1; --charcoal: #CFCAC3; --err: #B3261E; }
+body.look-paper .opt input:checked + span { background: #FDF1E8; }
+body.look-paper .result-card { background: #FFFFFF; }
+body.look-signal .top { flex-direction: column-reverse; align-items: flex-start; }
+body.look-signal .signal { width: 9rem; height: 9rem; margin: 0.25rem 0 -0.5rem; }
+body.look-signal .signal circle { stroke-width: 1.2; }
+body.look-signal h1 { font-size: clamp(2.4rem, 10vw, 3.8rem); }
+body.look-signal .opt span { border-radius: 999px; padding-left: 1.25rem; }
+body.look-signal .result-card { border-width: 2px; box-shadow: 0 0 0 6px #1A120B; }
+@media (prefers-reduced-motion: reduce) { *, *::before { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<main id="main">
+  <div class="top">
+    <img class="logo" src="../fm-logo-reversed.svg" alt="Finesse Marketing" width="1152" height="228">
+    <svg class="signal" viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+      <circle id="ring3" cx="26" cy="26" r="24"/><circle id="ring2" cx="26" cy="26" r="16.5"/><circle id="ring1" cx="26" cy="26" r="9"/>
+      <circle id="core" class="core" cx="26" cy="26" r="3.2"/>
+    </svg>
+  </div>
+
+  <section id="intro" aria-labelledby="h-offer">
+    <p class="kicker">From John's card</p>
+    <h1 id="h-offer"><span id="offer-headline">Leave with one clear next move</span><span class="dot">.</span></h1>
+    <p class="lede">Three quick questions, then I'll show you where I'd start. Want to talk it through? Book a <strong>free <span class="consult-min">20</span>-minute consultation</strong> with me.</p>
+    <ul class="meta"><li>About a minute</li><li>No email needed for your answer</li></ul>
+    <noscript><p style="margin-top:1.5rem">This page needs JavaScript for the questions. You can still reach John directly: phone <a href="tel:+61402203092">0402 203 092</a>.</p></noscript>
+  </section>
+
+  <form id="card-form" novalidate>
+    <section class="step" id="s1" data-step="1" aria-labelledby="q1">
+      <p class="count">Question 1 of 3</p>
+      <fieldset>
+        <legend><h2 id="q1" tabindex="-1">What would you most like help with?</h2></legend>
+        <div class="opts" data-name="need"></div>
+      </fieldset>
+    </section>
+
+    <section class="step" id="s2" data-step="2" aria-labelledby="q2" hidden>
+      <p class="count">Question 2 of 3</p>
+      <fieldset>
+        <legend><h2 id="q2" tabindex="-1">What kind of business do you run?</h2></legend>
+        <div class="opts two" data-name="biz"></div>
+      </fieldset>
+      <div class="field" id="biz-other-wrap" hidden style="margin-top:1rem">
+        <label for="biz_other">Business type <span class="opt-label">(optional)</span></label>
+        <input type="text" id="biz_other" maxlength="80" autocomplete="off">
+      </div>
+      <div class="row"><button type="button" class="link" data-back="1">Back</button><button type="button" class="btn ghost" id="biz-next" hidden>Continue</button></div>
+    </section>
+
+    <section class="step" id="s3" data-step="3" aria-labelledby="q3" hidden>
+      <p class="count">Question 3 of 3</p>
+      <fieldset aria-describedby="budget-hint">
+        <legend><h2 id="q3" tabindex="-1">What budget could you put toward this?</h2></legend>
+        <p class="hint" id="budget-hint">A guide only, not a quote or a minimum.</p>
+        <div class="opts" data-name="budget"></div>
+      </fieldset>
+      <div class="row"><button type="button" class="link" data-back="2">Back</button></div>
+    </section>
+
+    <section class="step" id="s4" data-step="4" aria-labelledby="h-result" hidden>
+      <h2 id="h-result" tabindex="-1">Your starting point<span class="dot">.</span></h2>
+      <div class="result-card fade" aria-live="polite">
+        <p class="caption">Based on your answers, not an audit of your business.</p>
+        <h3 id="r-title"></h3>
+        <p id="r-why"></p>
+        <p class="label">Try this first</p>
+        <p id="r-check"></p>
+        <p id="r-budget" style="margin-top:0.9rem"></p>
+      </div>
+      <div class="offer">
+        <p>Want a second pair of eyes on it? In a <strong>free <span class="consult-min">20</span>-minute consultation</strong> we'll work out what to check first and whether I can help. By video, or in person in Toowoomba. No obligation.</p>
+        <div class="row">
+          <button type="button" class="btn" id="open-contact">Request my free consultation</button>
+          <button type="button" class="link" data-back="3">Change my answers</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="step" id="s5" data-step="5" aria-labelledby="h-contact" hidden>
+      <h2 id="h-contact" tabindex="-1">Request your free consultation<span class="dot">.</span></h2>
+      <div class="summary" id="err-summary" role="alert" tabindex="-1" hidden></div>
+      <div class="field"><label for="name">Your name</label>
+        <input type="text" id="name" name="name" maxlength="100" autocomplete="name" required aria-describedby="name-err"><p class="err" id="name-err" hidden></p></div>
+      <div class="field"><label for="business">Business name</label>
+        <input type="text" id="business" name="business" maxlength="100" autocomplete="organization" required aria-describedby="business-err"><p class="err" id="business-err" hidden></p></div>
+      <fieldset class="field" aria-describedby="reply-err"><legend class="q">Best way for John to reply?</legend>
+        <div class="opts two" data-name="reply"></div><p class="err" id="reply-err" hidden></p></fieldset>
+      <div class="field" id="email-wrap" hidden><label for="email">Email address</label>
+        <input type="email" id="email" name="email" maxlength="254" autocomplete="email" inputmode="email" aria-describedby="email-err"><p class="err" id="email-err" hidden></p></div>
+      <div class="field" id="phone-wrap" hidden><label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone" maxlength="20" autocomplete="tel" inputmode="tel" aria-describedby="phone-err"><p class="err" id="phone-err" hidden></p></div>
+      <fieldset class="field" aria-describedby="meet-err"><legend class="q">How would you prefer to meet?</legend>
+        <div class="opts" data-name="meet"></div><p class="err" id="meet-err" hidden></p></fieldset>
+      <fieldset class="field"><legend class="q">Other things you're interested in <span class="opt-label">(optional)</span></legend>
+        <div class="opts two" data-name="services"></div></fieldset>
+      <div class="field"><label for="link">Website or Google listing link <span class="opt-label">(optional)</span></label>
+        <input type="text" id="link" name="link" maxlength="300" autocomplete="url" inputmode="url" aria-describedby="link-err"><p class="err" id="link-err" hidden></p></div>
+      <div class="field"><label for="note">Anything John should know? <span class="opt-label">(optional)</span></label>
+        <textarea id="note" name="note" maxlength="500" aria-describedby="note-err"></textarea><p class="err" id="note-err" hidden></p></div>
+      <div class="hp" aria-hidden="true"><label for="company_site">Leave this empty</label><input type="text" id="company_site" tabindex="-1" autocomplete="off"></div>
+      <div class="ts" id="ts"></div><p class="err" id="turnstile-err" hidden></p>
+      <p class="notice">John will use these details only to reply to this request. Nothing is added to a mailing list. <a href="../privacy.html#card-page">Read the privacy policy</a>.</p>
+      <div class="row">
+        <button type="submit" class="btn" id="send">Send my request to John</button>
+        <button type="button" class="link" data-back="4">Back</button>
+      </div>
+      <p class="err" id="send-err" role="alert" hidden></p>
+    </section>
+
+    <section class="step" id="s6" data-step="6" aria-labelledby="h-done" hidden>
+      <div class="done fade">
+        <h2 id="h-done" tabindex="-1">Your request has been received<span class="dot">.</span></h2>
+        <p>Reference: <span class="ref" id="receipt"></span></p>
+        <p>John will reply personally <span id="reply-by"></span>. Your first move is still above if you'd like to start on it now.</p>
+      </div>
+    </section>
+  </form>
+
+  <section class="direct" aria-label="Contact John directly">
+    <p>Rather just talk? Contact John directly.</p>
+    <div class="row">
+      <a class="btn ghost" href="tel:+61402203092">Call 0402 203 092</a>
+      <button type="button" class="btn ghost" id="email-me" hidden>Email John</button>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>Finesse Marketing Reporting is my in-house software. It connects to the Google Ads API to build campaigns, apply approved changes and prepare reports, only for the Google Ads accounts my clients have given me access to. Read the <a href="../privacy.html">privacy policy</a>.</p>
+  <p>Finesse Marketing is a trading name of J-Money Productions Pty Ltd, ABN 87 641 803 278, Toowoomba QLD.</p>
+</footer>
+<script>
+(function () {
+  "use strict";
+  // ---- John's two choices live here (one line each) ----
+  var OFFER_HEADLINE = "Leave with one clear next move";
+  var CONSULT_MIN = 20;
+  // ---- fixed settings ----
+  var VERSION = "card-1.0";
+  var ENDPOINT = "https://fm-card-intake.logo-site.workers.dev/api/lead";
+  var SITEKEY = "0x4AAAAAAG1SWugWlcaH14FZ";
+  var started = Date.now();
+
+  var NEEDS = [["google_ads", "Google Ads"], ["meta_ads", "Facebook and Instagram ads"], ["website", "My website"],
+    ["measure", "Knowing what is working"], ["ai", "AI and automation"], ["video", "Video and content"], ["unsure", "Not sure where to start"]];
+  var BIZ = [["trades", "Trades and home services"], ["professional", "Professional services"], ["health", "Health and care"],
+    ["retail", "Retail or online store"], ["hospitality", "Hospitality and tourism"], ["b2b", "Business-to-business"],
+    ["other", "Something else"], ["planning", "Still planning"]];
+  var BUDGET = [["u1k", "Under $1,000"], ["1k", "$1,000 to $2,499"], ["2_5k", "$2,500 to $4,999"], ["5k", "$5,000 or more"], ["unsure", "Not sure yet"]];
+  var MEET = [["video", "Video"], ["in_person", "In person in Toowoomba"], ["decide", "Help me decide"]];
+  var REPLY = [["email", "Email"], ["phone", "Phone"]];
+
+  // What a "result" means for each kind of business (used inside the recommendations).
+  var GOAL = { trades: "calls and quote requests", professional: "enquiries and bookings", health: "appointment requests",
+    retail: "sales", hospitality: "bookings", b2b: "quote and meeting requests", other: "enquiries", planning: "enquiries" };
+
+  // The first move per need: rules-based, not an audit (research 2026-12-10, Concept B).
+  function recommend(a) {
+    var g = GOAL[a.biz] || "enquiries", shop = a.biz === "retail", plan = a.biz === "planning", r;
+    switch (a.need) {
+      case "google_ads": r = {
+        title: "Check that Google Ads is counting real " + g + " before you spend more.",
+        why: "Ads learn from whatever you tell them is a result. If the count is off, every bid and budget decision is built on the wrong number.",
+        check: "Put last month's " + g + " from Google Ads next to the ones you actually received. If they don't roughly match, fix that first." }; break;
+      case "meta_ads": r = {
+        title: "Make sure Facebook and Instagram are chasing " + g + ", not cheap clicks.",
+        why: "Meta finds people who do the thing you ask it to optimise for. Ask for clicks and you get clickers, not customers.",
+        check: "Open a campaign and see which result it optimises for, then check that your site actually records that action." }; break;
+      case "website": r = shop ? {
+        title: "Walk the path from a product to a finished checkout, on your phone.",
+        why: "Most visitors arrive on a phone. One slow or confusing step between the product and payment costs more sales than any ad can win back.",
+        check: "Buy something from your own store on your phone and note every point you hesitate." } : {
+        title: "Walk the path from your home page to an enquiry, on your phone.",
+        why: (plan ? "Starting out is the cheapest time to get this right. " : "") + "Most visitors arrive on a phone, and they leave fast if the next step isn't obvious.",
+        check: "Time how long it takes, on your phone, to find your number or enquiry form from the home page." }; break;
+      case "measure": r = {
+        title: "Match the " + g + " your reports show with the ones you really got.",
+        why: "Reports and reality drift apart quietly. Until they agree, you can't tell what is working.",
+        check: "Pick one recent week and count both. The gap tells you where to look." }; break;
+      case "ai": r = {
+        title: "Pick one repetitive job and automate only that.",
+        why: "AI pays off on a task you do every week with the same steps, not as a big project.",
+        check: "List three jobs that eat your week and follow the same steps each time. Start with the most boring one." }; break;
+      case "video": r = {
+        title: "Decide who one video is for and what they should do next.",
+        why: "A clear audience and a single next step beat polish. Most video misses because it tries to speak to everyone.",
+        check: "Write one line: who it's for, and the one action you want them to take after watching." }; break;
+      default: r = {
+        title: plan ? "Get clear on who your first customers are and how they'll find you." : "Start with what's already bringing you " + g + ".",
+        why: "Before choosing channels, it pays to know where the work comes from now, so you build on what works instead of guessing.",
+        check: plan ? "Ask five people who'd buy from you where they'd look for a business like yours." : "Ask your last ten customers how they found you, and write it down." };
+    }
+    var ads = a.need === "google_ads" || a.need === "meta_ads";
+    if (a.budget === "u1k" || plan) r.budget = "Start small. This first step costs nothing but an hour of your time.";
+    else if (a.budget === "5k") r.budget = ads ? "At this level of spend, a second opinion on what you already pay for is worth having before you add more." : "At this budget, it's worth checking the basics before committing to a bigger build.";
+    else if (a.budget === "unsure") r.budget = "No budget yet is fine. Knowing your starting point makes that decision easier.";
+    else r.budget = "";
+    return r;
+  }
+
+  var $ = function (id) { return document.getElementById(id); };
+  if (location.hostname !== "finessemarketing.au") {   // design options preview only
+    var look = new URLSearchParams(location.search).get("look");
+    if (look === "paper" || look === "signal") document.body.classList.add("look-" + look);
+    if (look === "paper") document.querySelector(".logo").src = "../fm-logo-colour.svg";
+  }
+  var form = $("card-form");
+  var state = { need: "", biz: "", budget: "", reply: "", meet: "", services: [], result: "" };
+  var sid = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : fallbackUuid();
+  var utm = (function () {
+    var q = new URLSearchParams(location.search), s = q.getAll("utm_source"), m = q.getAll("utm_medium");
+    return { source: s.length === 1 ? s[0].slice(0, 40) : (s.length ? "multiple" : ""), medium: m.length === 1 ? m[0].slice(0, 40) : "" };
+  })();
+  window.dataLayer = window.dataLayer || [];
+  function track(ev, extra) {   // no names, emails, phones, links, notes or answer text: ids only
+    var o = { event: ev, form_id: "card", form_version: VERSION };
+    for (var k in extra || {}) o[k] = extra[k];
+    window.dataLayer.push(o);
+  }
+  function fallbackUuid() {
+    var b = new Uint8Array(16); crypto.getRandomValues(b); b[6] = (b[6] & 15) | 64; b[8] = (b[8] & 63) | 128;
+    var h = Array.prototype.map.call(b, function (x) { return (x + 256).toString(16).slice(1); }).join("");
+    return h.slice(0, 8) + "-" + h.slice(8, 12) + "-" + h.slice(12, 16) + "-" + h.slice(16, 20) + "-" + h.slice(20);
+  }
+
+  // Offer wording and length from the two settings above.
+  $("offer-headline").textContent = OFFER_HEADLINE;
+  Array.prototype.forEach.call(document.querySelectorAll(".consult-min"), function (n) { n.textContent = String(CONSULT_MIN); });
+
+  function build(name, list, multi) {
+    var box = form.querySelector('.opts[data-name="' + name + '"]');
+    list.forEach(function (o) {
+      if (multi && o[0] === "unsure") return;
+      var lab = document.createElement("label"); lab.className = "opt" + (multi ? " check" : "");
+      var inp = document.createElement("input"); inp.type = multi ? "checkbox" : "radio"; inp.name = name; inp.value = o[0];
+      var sp = document.createElement("span"); sp.textContent = o[1];
+      lab.appendChild(inp); lab.appendChild(sp); box.appendChild(lab);
+    });
+  }
+  build("need", NEEDS); build("biz", BIZ); build("budget", BUDGET); build("reply", REPLY); build("meet", MEET); build("services", NEEDS, true);
+
+  function rings(n) {
+    ["ring3", "ring2", "ring1"].forEach(function (id, i) { $(id).classList.toggle("on", i < n); });
+    $("core").classList.toggle("on", n >= 4);
+  }
+  var VISIBLE = { 1: [1], 2: [2], 3: [3], 4: [4], 5: [4, 5], 6: [4, 6] };
+  function show(n, focus) {
+    for (var i = 1; i <= 6; i++) $("s" + i).hidden = VISIBLE[n].indexOf(i) < 0;
+    document.querySelector(".offer").hidden = n >= 5;
+    rings(Math.min(n - 1, 4));
+    if (focus !== false) {
+      var h = $("s" + n).querySelector("h2");
+      if (h) { h.focus({ preventScroll: true }); $("s" + n).scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); }
+    }
+  }
+  var anyStart = false;
+  form.addEventListener("change", function (e) {
+    var t = e.target;
+    if (!anyStart && t.name === "need") { anyStart = true; track("fm_card_start"); }
+    if (t.name === "services") { state.services = Array.prototype.map.call(form.querySelectorAll('input[name=services]:checked'), function (x) { return x.value; }); return; }
+    if (!t.name || t.type !== "radio") return;
+    state[t.name] = t.value;
+    if (t.name === "need") { track("fm_card_step", { step_id: "need" }); later(function () { show(2); }); }
+    if (t.name === "biz") {
+      var other = t.value === "other";
+      $("biz-other-wrap").hidden = !other; $("biz-next").hidden = !other;
+      if (!other) { track("fm_card_step", { step_id: "biz" }); later(function () { budgetQ(); show(3); }); }
+    }
+    if (t.name === "budget") { track("fm_card_step", { step_id: "budget" }); later(reveal); }
+    if (t.name === "reply") { $("email-wrap").hidden = t.value !== "email"; $("phone-wrap").hidden = t.value !== "phone"; clearErr(t.value === "email" ? "phone" : "email"); clearErr("reply"); }
+    if (t.name === "meet") clearErr("meet");
+  });
+  function later(fn) { setTimeout(fn, matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 220); }
+  $("biz-next").addEventListener("click", function () { track("fm_card_step", { step_id: "biz" }); budgetQ(); show(3); });
+  function budgetQ() {
+    var ads = state.need === "google_ads" || state.need === "meta_ads";
+    $("q3").textContent = ads ? "What could you put toward advertising and management each month?" : "What could you put toward this to start?";
+  }
+  function reveal() {
+    var r = recommend(state);
+    state.result = state.need + ":" + state.biz;
+    $("r-title").textContent = r.title; $("r-why").textContent = r.why; $("r-check").textContent = r.check;
+    $("r-budget").textContent = r.budget; $("r-budget").hidden = !r.budget;
+    show(4);
+    track("fm_card_result", { result_category: state.need });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-back]"), function (b) {
+    b.addEventListener("click", function () { show(Number(b.getAttribute("data-back"))); });
+  });
+
+  var tsWidget = null, tsLoading = false;
+  function loadTurnstile() {
+    if (tsLoading) return; tsLoading = true;
+    window.fmTsReady = function () {
+      tsWidget = window.turnstile.render("#ts", { sitekey: SITEKEY, action: "card_lead", theme: "dark", "refresh-expired": "auto" });
+    };
+    var s = document.createElement("script");
+    s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=fmTsReady"; s.async = true; s.defer = true;
+    document.head.appendChild(s);
+  }
+  $("open-contact").addEventListener("click", function () { show(5); loadTurnstile(); });
+
+  var FIELDS = ["name", "business", "reply", "email", "phone", "meet", "link", "note", "turnstile"];
+  function setErr(f, msg) {
+    var p = $(f + "-err"); if (!p) return;
+    p.textContent = msg; p.hidden = false;
+    var inp = $(f); if (inp) inp.setAttribute("aria-invalid", "true");
+  }
+  function clearErr(f) { var p = $(f + "-err"); if (p) { p.hidden = true; p.textContent = ""; } var inp = $(f); if (inp) inp.removeAttribute("aria-invalid"); }
+  function check() {
+    FIELDS.forEach(clearErr);
+    var errs = [], v = function (id) { return $(id).value.trim(); };
+    if (!v("name")) errs.push(["name", "Please enter your name."]);
+    if (!v("business")) errs.push(["business", "Please enter your business name."]);
+    if (!state.reply) errs.push(["reply", "Please choose email or phone."]);
+    if (state.reply === "email" && !/^[^\s@<>()",;:]{1,64}@[A-Za-z0-9.-]{1,190}\.[A-Za-z]{2,24}$/.test(v("email"))) errs.push(["email", "Please enter an email address like name@business.com.au."]);
+    if (state.reply === "phone" && (!/^\+?[0-9 ()-]{8,20}$/.test(v("phone")) || v("phone").replace(/\D/g, "").length < 8)) errs.push(["phone", "Please enter a phone number with at least 8 digits."]);
+    if (!state.meet) errs.push(["meet", "Please choose how you'd like to meet."]);
+    return errs;
+  }
+  function summary(errs) {
+    var box = $("err-summary");
+    if (!errs.length) { box.hidden = true; return; }
+    box.textContent = "";
+    var p = document.createElement("p"); p.style.margin = "0 0 .4rem"; p.textContent = "Please fix " + (errs.length === 1 ? "this" : "these") + " before sending:"; box.appendChild(p);
+    errs.forEach(function (e) { setErr(e[0], e[1]); var a = document.createElement("a"); a.href = "#" + e[0]; a.textContent = e[1]; a.style.display = "block"; a.style.color = "var(--paper)"; box.appendChild(a); });
+    box.hidden = false; box.focus();
+  }
+  var sending = false, done = false;
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (sending || done) return;
+    $("send-err").hidden = true;
+    var errs = check();
+    if (errs.length) { summary(errs); track("fm_card_error", { error_code: "validation" }); return; }
+    summary([]);
+    var token = window.turnstile && tsWidget !== null ? window.turnstile.getResponse(tsWidget) : "";
+    if (!token) { setErr("turnstile", "Please complete the spam check above, then send."); track("fm_card_error", { error_code: "turnstile" }); return; }
+    var body = {
+      sid: sid, v: VERSION, t: Date.now() - started, hp: $("company_site").value, ts: token, result: state.result, utm: utm,
+      answers: { need: state.need, biz: state.biz, biz_other: state.biz === "other" ? $("biz_other").value.trim() : "", budget: state.budget },
+      contact: { name: $("name").value.trim(), business: $("business").value.trim(), services: state.services, link: $("link").value.trim(),
+        meet: state.meet, reply: state.reply, email: state.reply === "email" ? $("email").value.trim() : "", phone: state.reply === "phone" ? $("phone").value.trim() : "",
+        note: $("note").value.trim() }
+    };
+    sending = true; $("send").disabled = true; $("send").textContent = "Sending...";
+    track("fm_card_submit_attempt");
+    fetch(ENDPOINT, { method: "POST", mode: "cors", credentials: "omit", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json().then(function (j) { return { status: r.status, j: j }; }); })
+      .then(function (res) {
+        if (res.j && res.j.ok && res.j.receipt) return received(res.j.receipt);
+        var j = res.j || {};
+        if (j.field && $(j.field + "-err")) setErr(j.field, j.error); else failed(j.error);
+        if (j.field === "turnstile" && window.turnstile) window.turnstile.reset(tsWidget);
+        track("fm_card_error", { error_code: "server_" + res.status });
+      })
+      .catch(function () { return statusCheck(); })
+      .then(function () { sending = false; if (!done) { $("send").disabled = false; $("send").textContent = "Send my request to John"; } });
+  });
+  function statusCheck() {   // the request may have arrived even if the reply was lost: ask by submission id before offering a retry
+    return fetch(ENDPOINT.replace(/lead$/, "status"), { method: "POST", mode: "cors", credentials: "omit", headers: { "content-type": "application/json" }, body: JSON.stringify({ sid: sid }) })
+      .then(function (r) { return r.json(); })
+      .then(function (j) { if (j && j.received && j.receipt) received(j.receipt); else failed(); })
+      .catch(function () { failed(); track("fm_card_error", { error_code: "network" }); });
+  }
+  function failed(msg) {
+    var p = $("send-err");
+    p.textContent = (msg && msg.indexOf("Too many") === 0 ? msg + " " : "") + "Your request has not been confirmed. Your answers are still here. Please try again, or call John on 0402 203 092.";
+    p.hidden = false;
+    if (window.turnstile && tsWidget !== null) window.turnstile.reset(tsWidget);
+  }
+  function received(ref) {
+    done = true;
+    $("receipt").textContent = ref;
+    $("reply-by").textContent = state.reply === "phone" ? "by phone" : "by email";
+    $("s5").hidden = true; $("s6").hidden = false; $("s4").hidden = false;
+    rings(4);
+    var h = $("h-done"); h.focus({ preventScroll: true }); h.scrollIntoView({ block: "start" });
+    var key = "fm_card_lead_" + ref;
+    try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, "1"); } catch (e) { /* storage off: the done flag still stops repeats on this page */ }
+    track("generate_lead", { lead_source: "card" });   // once per receipt, only after the Worker stored it
+  }
+
+  // Contact John directly: the same spam-safe email button as the holding page.
+  (function () {
+    var b = $("email-me"), k = [116,104,112,115,123,118,65,113,118,111,117,71,109,112,117,108,122,122,108,116,104,121,114,108,123,112,117,110,53,104,124];
+    b.hidden = false;
+    b.addEventListener("click", function () { var s = ""; for (var i = 0; i < k.length; i++) s += String.fromCharCode(k[i] - 7); location.href = s; });
+  })();
+
+  track("fm_card_view", { utm_source: utm.source === "card" ? "card" : (utm.source ? "other" : "none") });
+})();
+</script>
+</body>
+</html>
