@@ -140,7 +140,7 @@ body.look-signal .result-card { border-width: 2px; box-shadow: 0 0 0 6px #1A120B
   <section id="intro" aria-labelledby="h-offer">
     <p class="kicker">From John's card</p>
     <h1 id="h-offer"><span id="offer-headline">A straight answer on your marketing</span><span class="dot">.</span></h1>
-    <p class="lede">Three quick questions, then I'll show you where I'd start. Want to talk it through? Book a <strong>free <span class="consult-min">20</span>-minute consultation</strong> with me.</p>
+    <p class="lede"><span id="offer-sub">Three quick questions, then I'll show you where I'd start.</span> Want to talk it through? Book a <strong>free <span class="consult-min">20</span>-minute consultation</strong> with me.</p>
     <ul class="meta"><li>About a minute</li><li>No email needed for your answer</li></ul>
     <noscript><p style="margin-top:1.5rem">This page needs JavaScript for the questions. You can still reach John directly: phone <a href="tel:+61402203092">0402 203 092</a>.</p></noscript>
   </section>
@@ -253,6 +253,7 @@ body.look-signal .result-card { border-width: 2px; box-shadow: 0 0 0 6px #1A120B
   "use strict";
   // ---- John's two choices live here (one line each) ----
   var OFFER_HEADLINE = "A straight answer on your marketing";
+  var OFFER_SUB = "Three quick questions, then I'll show you where I'd start.";
   var CONSULT_MIN = 20;
   // ---- fixed settings ----
   var VERSION = "card-1.0";
@@ -344,6 +345,7 @@ body.look-signal .result-card { border-width: 2px; box-shadow: 0 0 0 6px #1A120B
 
   // Offer wording and length from the two settings above.
   $("offer-headline").textContent = OFFER_HEADLINE;
+  $("offer-sub").textContent = OFFER_SUB;
   Array.prototype.forEach.call(document.querySelectorAll(".consult-min"), function (n) { n.textContent = String(CONSULT_MIN); });
 
   function build(name, list, multi) {
