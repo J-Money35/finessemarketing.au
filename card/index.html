@@ -4,8 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Finesse Marketing | Your first move</title>
-<meta name="description" content="Three quick questions, one clear next move for your marketing, and a free consultation with John Hewitt in Toowoomba.">
+<!-- Card scans only (John 22-12-2026): on the live site, a visit without utm_source=card goes to the home page. -->
+<script>(function(){if(location.hostname.replace(/^www\./,"")!=="finessemarketing.au")return;var s=new URLSearchParams(location.search).getAll("utm_source");if(s.length!==1||s[0]!=="card"){location.replace("/");}})();</script>
+<title>If I owned your business, this is where I'd start | Finesse Marketing</title>
+<meta name="description" content="Three quick questions from John Hewitt in Toowoomba, then the first thing he'd do if your business were his. Straight advice, no email needed.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Finesse Marketing">
+<meta property="og:title" content="If I owned your business, this is where I'd start">
+<meta property="og:description" content="Three quick questions, then the first thing John Hewitt would do if your business were his.">
+<meta property="og:url" content="https://finessemarketing.au/card/">
+<meta property="og:image" content="https://finessemarketing.au/og-image.png">
+<meta property="og:locale" content="en_AU">
 <meta name="theme-color" content="#000000">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="../favicon.ico?v=20261123" sizes="any">
@@ -13,7 +22,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=20261123">
 <link rel="preload" href="../fonts/outfit-wght.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/ibm-plex-sans-wght.woff2" as="font" type="font/woff2" crossorigin>
-<!-- FM card page 1.0 (backlog 2047, 18-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
+<!-- FM card page 1.5 (backlog 2047 and 2249, 22-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
      repo J-Money35/finessemarketing.au as /card/index.html. The holding page, its footer and privacy page are separate files. -->
 <style>
 @font-face { font-family: "Outfit"; src: url("../fonts/outfit-wght.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
@@ -34,11 +43,6 @@ body {
 main { flex: 1; width: 100%; max-width: 40rem; margin: 0 auto; padding: 1.25rem 1.25rem 2.5rem; }
 .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.6rem; }
 .logo { display: block; width: min(56vw, 14rem); height: auto; }
-.signal { width: 2.75rem; height: 2.75rem; flex: none; }
-.signal circle { fill: none; stroke: var(--charcoal); stroke-width: 2; transition: stroke .24s ease; }
-.signal circle.on { stroke: var(--orange); }
-.signal .core { fill: var(--charcoal); stroke: none; transform-origin: 26px 26px; transition: fill .24s ease, transform .24s ease; }
-.signal .core.on { fill: var(--orange); transform: scale(1.35); }
 .kicker { font-family: "Outfit", Arial, sans-serif; font-weight: 500; font-size: 0.8125rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--orange); margin: 0 0 0.85rem; }
 h1, h2 { font-family: "Outfit", Arial, sans-serif; letter-spacing: -0.02em; text-wrap: balance; }
 h1 { font-weight: 700; font-size: clamp(2rem, 8vw, 3.4rem); line-height: 1.04; margin: 0 0 0.9rem; }
@@ -67,7 +71,6 @@ legend { padding: 0; }
 .opt input:checked + span { border-color: var(--orange); background: #1A120B; }
 .opt input:checked + span::before { border-color: var(--orange); box-shadow: inset 0 0 0 0.24rem var(--panel), inset 0 0 0 0.6rem var(--orange); }
 .opt input:focus-visible + span { outline: 3px solid var(--orange); outline-offset: 3px; }
-@media (hover: hover) { .opt span:hover { border-color: var(--soft); } }
 .hint { font-size: 0.9375rem; color: var(--muted); margin: -0.5rem 0 1rem; }
 .row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; margin-top: 1.5rem; }
 .btn {
@@ -77,7 +80,6 @@ legend { padding: 0; }
 }
 .btn[disabled] { opacity: 0.55; cursor: progress; }
 .btn.ghost { background: transparent; color: var(--paper); border-color: var(--charcoal); font-weight: 500; }
-.btn.ghost:hover { border-color: var(--orange); }
 .link { background: none; border: 0; padding: 0.5rem 0; color: var(--soft); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; min-height: 2.75rem; }
 .btn:focus-visible, .link:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--paper); outline-offset: 3px; }
 .result-card { border: 1px solid var(--orange); border-radius: 1.1rem; padding: 1.4rem 1.25rem 1.25rem; background: linear-gradient(180deg, #170F08 0%, var(--panel) 70%); }
@@ -85,7 +87,15 @@ legend { padding: 0; }
 .result-card h3 { font-family: "Outfit", Arial, sans-serif; font-weight: 600; font-size: 1.375rem; line-height: 1.25; margin: 0 0 0.75rem; color: var(--paper); }
 .result-card .label { font-family: "Outfit", Arial, sans-serif; font-size: 0.8125rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--orange); margin: 1.1rem 0 0.3rem; }
 .result-card p { margin-bottom: 0.5rem; }
-.offer { margin-top: 1.75rem; }
+.offer { margin-top: 1.25rem; padding-top: 0.25rem; border-top: 1px solid var(--charcoal); }
+.extra { margin-top: 1.75rem; }
+.extra .seen:not(:first-child) { margin-top: 1.25rem; }
+.fact { margin-top: 1rem; padding: 1.1rem 1.25rem; border-radius: 1.1rem; background: var(--orange); color: var(--ink); }
+.fact p { color: var(--ink); margin: 0; }
+.fact .label { font-family: "Outfit", Arial, sans-serif; font-weight: 600; font-size: 0.8125rem; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.35rem; }
+#r-fact { font-family: "Outfit", Arial, sans-serif; font-weight: 500; font-size: 1.1875rem; line-height: 1.35; }
+.fact .src { font-size: 0.8125rem; margin-top: 0.6rem; }
+.fact .src a { color: var(--ink); }
 .field { margin: 0 0 1.15rem; }
 .field label, .field .q { display: block; font-weight: 600; color: var(--paper); margin-bottom: 0.4rem; font-size: 1rem; }
 .field .opt-label { font-weight: 400; color: var(--muted); }
@@ -112,36 +122,142 @@ input[aria-invalid=true], textarea[aria-invalid=true] { border-color: var(--err)
 @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 footer { width: 100%; max-width: 40rem; margin: 0 auto; padding: 1.5rem 1.25rem 2rem; border-top: 1px solid var(--charcoal); color: var(--muted); font-size: 0.8125rem; line-height: 1.55; }
 footer p { color: var(--muted); margin: 0 0 0.5rem; }
+/* Google's badge, their own snippet: never recoloured, 100 px or taller, half its height clear all round. */
+.gp { display: block; width: 110px; margin: 53px 0; transition: transform .2s ease; }
+.gp img { display: block; width: 110px; height: auto; }
 .sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 @media (min-width: 48rem) { main { padding-top: 3.5rem; } .top { margin-bottom: 3rem; } }
-/* Design options (library only): ?look=paper or ?look=signal works on a local preview, never on finessemarketing.au. */
-body.look-paper { --black: #F5F2EE; --paper: #121212; --soft: #3B3B3A; --muted: #6B6862; --panel: #FFFFFF; --line: #DDD8D1; --charcoal: #CFCAC3; --err: #B3261E; }
-body.look-paper .opt input:checked + span { background: #FDF1E8; }
-body.look-paper .result-card { background: #FFFFFF; }
-body.look-signal .top { flex-direction: column-reverse; align-items: flex-start; }
-body.look-signal .signal { width: 9rem; height: 9rem; margin: 0.25rem 0 -0.5rem; }
-body.look-signal .signal circle { stroke-width: 1.2; }
-body.look-signal h1 { font-size: clamp(2.4rem, 10vw, 3.8rem); }
-body.look-signal .opt span { border-radius: 999px; padding-left: 1.25rem; }
-body.look-signal .result-card { border-width: 2px; box-shadow: 0 0 0 6px #1A120B; }
-@media (prefers-reduced-motion: reduce) { *, *::before { transition: none !important; animation: none !important; } }
+.ic { width: 1.35rem; height: 1.35rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s ease, color .2s ease, opacity .2s ease; }
+.btn.ghost .ic { color: var(--orange); }
+.points { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; max-width: 30rem; }
+.points li { margin: 0; padding: 0; font-family: "Outfit", Arial, sans-serif; font-weight: 500; font-size: 1rem; line-height: 1.25; color: var(--paper); }
+.points li::before { display: none; }
+.points svg { display: block; width: 2.75rem; height: 2.75rem; margin-bottom: 0.5rem; fill: none; stroke: var(--orange); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
+.points .cut, .points .hand, .points .dart { stroke: var(--paper); }
+.points .hand { transform-origin: 24px 27px; }
+@media (max-width: 359px) { .points li { font-size: 0.875rem; } }
+@media (prefers-reduced-motion: no-preference) {
+  .points .d, .points .cut { stroke-dasharray: 1; animation: pt-draw 0.6s 1.1s ease-out both; }
+  .points .cut { animation-duration: 0.25s; animation-delay: 1.9s; }
+  .points .hand { animation: pt-spin 1.1s 1.5s cubic-bezier(.3, 0, .2, 1) both; }
+  .points .dart { animation: pt-dart 0.28s 2.1s cubic-bezier(.5, 0, 1, 1) both; }
+}
+@keyframes pt-draw { from { stroke-dashoffset: 1; opacity: 0; } 1% { opacity: 1; } to { stroke-dashoffset: 0; } }
+@keyframes pt-spin { from { transform: rotate(0); } to { transform: rotate(360deg); } }
+@keyframes pt-dart { from { transform: translate(22px, -22px); opacity: 0; } to { transform: none; opacity: 1; } }
+.opt .pic::before { display: none; }
+.opt .pic .ic { color: var(--orange); }
+.opt .pic .go { margin-left: auto; width: 1.1rem; height: 1.1rem; opacity: 0; transform: translateX(-0.5rem); }
+.opt input:checked + .pic .go, .opt input:focus-visible + .pic .go { opacity: 1; transform: none; }
+.extra .seen { font-family: "Outfit", Arial, sans-serif; font-size: 0.8125rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--orange); margin: 0 0 0.3rem; }
+.opts .opt span { height: 100%; }
+.direct .btn { flex: 1 1 auto; padding-left: 1.1rem; padding-right: 1.1rem; }
+.btn { transition: background .2s ease, border-color .2s ease, color .2s ease, transform .2s ease; }
+.btn:active, .opt span:active { transform: scale(0.985); }
+@media (hover: hover) {
+  .opt span { transition: border-color .2s ease, background .2s ease, transform .2s ease; }
+  .opt span:hover { border-color: var(--orange); background: #150F0A; transform: translateX(0.3rem); }
+  .opt .pic:hover .go { opacity: 1; transform: none; }
+  .btn:hover { background: var(--paper); border-color: var(--paper); transform: translateY(-2px); }
+  .btn.ghost:hover { background: var(--orange); border-color: var(--orange); color: var(--ink); }
+  .btn.ghost:hover .ic { color: var(--ink); }
+  .link:hover, footer a:hover, .notice a:hover { color: var(--orange); }
+}
+/* bx:css */
+/* Bullseye split 1.0 (John 22-12-2026). Whole target, arrow flies in, rings split as the tip touches, dollar signs spill, once.
+   Every time below is seconds after --bx-start; --bx-pace stretches or squeezes the lot (1 = John's approved pace, 2 = half speed).
+     0.00 arrow leaves | 0.255 tip touches the outer ring: split starts | 0.36 arrow home: ring pulse, thud, first dollars | 1.95 all clear
+   States: no class = finished picture (also reduced motion and no script); .pre = whole target, waiting; .go = playing. */
+.bx { --bx-start: .3s; --bx-pace: 1; --bx-accent: #ED741A; --bx-rings: #FFFFFF; overflow: hidden; }
+.bx svg { display: block; width: 100%; height: 100%; }
+.bx .arr, .bx .sw path, .bx .tgt { transform-origin: 0 0; }
+.bx .arr, .bx .sw path { fill: var(--bx-accent); }
+.bx .tgt path { fill: var(--bx-rings); }
+.bx .shard circle, .bx .whole circle { fill: none; stroke: var(--bx-rings); }
+.bx .shard, .bx .whole { display: none; transform-box: fill-box; transform-origin: center; }
+.bx.pre .shard, .bx.go .shard, .bx.pre .whole, .bx.go .whole { display: inline; }
+.bx.pre .arr, .bx.pre .sw { opacity: 0; }
+.bx .ring { fill: none; stroke: var(--bx-accent); stroke-width: .6; opacity: 0; transform-box: fill-box; transform-origin: center; }
+.bx .cash text { opacity: 0; font: 600 6.2px "Outfit", system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+.bx.go .arr { animation: bx-fly calc(.45s * var(--bx-pace)) cubic-bezier(.4,.2,.8,.8) var(--bx-start) both; }
+.bx.go .whole { animation: bx-gone .01s linear calc(var(--bx-start) + .255s * var(--bx-pace)) both; }
+.bx.go .sa { animation: bx-sa calc(.34s * var(--bx-pace)) cubic-bezier(.1,.8,.3,1) calc(var(--bx-start) + .255s * var(--bx-pace)) both; }
+.bx.go .sb { animation: bx-sb calc(.34s * var(--bx-pace)) cubic-bezier(.1,.8,.3,1) calc(var(--bx-start) + .255s * var(--bx-pace)) both; }
+.bx.go .sw path { animation: bx-sw calc(.18s * var(--bx-pace)) cubic-bezier(.2,.8,.3,1.1) calc(var(--bx-start) + .26s * var(--bx-pace)) both; }
+.bx.go .tgt { animation: bx-thud calc(.4s * var(--bx-pace)) ease-out calc(var(--bx-start) + .34s * var(--bx-pace)); }
+.bx.go .ring { animation: bx-ring calc(.75s * var(--bx-pace)) ease-out calc(var(--bx-start) + .36s * var(--bx-pace)) both; }
+.bx.go .cash text { animation: bx-cash calc(var(--t) * var(--bx-pace)) cubic-bezier(.2,.6,.35,1) calc(var(--bx-start) + var(--d) * var(--bx-pace)) both; }
+@keyframes bx-fly { from { transform: translate(-300px, -117px); } 80% { transform: translate(4px, 1.5px); } to { transform: none; } }
+@keyframes bx-gone { from { opacity: 1; } to { opacity: 0; } }
+@keyframes bx-sa { from { opacity: 1; transform: none; } to { opacity: 0; transform: translate(-6px, -48px) rotate(-22deg) scale(.9); } }
+@keyframes bx-sb { from { opacity: 1; transform: none; } to { opacity: 0; transform: translate(-40px, 30px) rotate(18deg) scale(.9); } }
+@keyframes bx-sw { from { opacity: 0; transform: scale(.25); } to { opacity: 1; transform: none; } }
+@keyframes bx-thud { 0% { transform: none; } 35% { transform: rotate(-2.2deg) scale(1.02); } 100% { transform: none; } }
+@keyframes bx-ring { 0% { opacity: 0; transform: scale(.4); } 1% { opacity: .9; } to { opacity: 0; transform: scale(6); } }
+@keyframes bx-cash {
+  0% { opacity: 0; transform: translate(0, 0) scale(.3); }
+  12% { opacity: 1; }
+  45% { transform: translate(var(--x1), var(--y1)) rotate(calc(var(--r) * .4)) scale(1); }
+  70% { opacity: .9; }
+  100% { opacity: 0; transform: translate(var(--x2), var(--y2)) rotate(var(--r)) scale(.85); }
+}
+/* bx:end */
+.bx { margin: 0 -1.25rem 1.5rem; height: clamp(10.5rem, 29vh, 19rem); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+@media (min-width: 40rem) { .bx { height: auto; aspect-ratio: 90 / 55; margin: 0 0 2rem; border-radius: 1.1rem; border: 1px solid var(--line); } }
+@media (min-width: 40rem) and (max-height: 33.9rem) { .bx { aspect-ratio: auto; height: 56vh; } .bx svg { width: auto; aspect-ratio: 90 / 55; margin-left: auto; } main { padding-top: 1.25rem; } .top { margin-bottom: 1rem; } }
+.why { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.why blockquote { text-wrap: balance; margin: 0 0 1rem; padding-left: 1rem; border-left: 3px solid var(--orange); font-family: "Outfit", Arial, sans-serif; font-weight: 500; font-size: 1.375rem; line-height: 1.3; color: var(--paper); }
+/* desktop stage: the target takes the right of the window and stays put, the questions scroll on the left */
+@media (min-width: 64rem) and (min-height: 34rem) {
+  body.stage main { max-width: none; margin: 0; padding: 3rem 0 2.5rem max(4vw, calc(50vw - 46rem)); }
+  body.stage main > *:not(.bx), body.stage footer { width: 36vw; max-width: 36rem; }
+  body.stage footer { margin: 0 0 0 max(4vw, calc(50vw - 46rem)); padding-left: 0; padding-right: 0; }
+  body.stage h1 { font-size: clamp(2.6rem, 3.6vw, 3.9rem); }
+  body.stage .bx { position: fixed; inset: 0 0 0 auto; width: 54vw; height: auto; aspect-ratio: auto; margin: 0; border: 0; border-radius: 0; overflow: visible; pointer-events: none; z-index: 2; }
+  body.stage .bx svg { position: absolute; right: 0; top: 50%; height: auto; aspect-ratio: 90 / 55; transform: translateY(-58%); overflow: visible; }
+  body.wide .bx { width: 100vw; height: 31rem; aspect-ratio: auto; margin: 0 0 2.5rem calc(50% - 50vw); border: 0; border-radius: 0; }
+  body.wide .bx svg { width: 48rem; height: 29.3rem; margin-top: 2.6rem; margin-left: calc(50vw - 37.9rem); overflow: visible; }
+  body.wide main { padding-top: 2rem; } body.wide .top { margin-bottom: 0; }
+  body.stage .bx .tgt path, body.stage .bx .sw path, body.stage .bx .arr { pointer-events: auto; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before { transition: none !important; animation: none !important; } .opt span:hover, .btn:hover { transform: none !important; } }
 </style>
 </head>
-<body>
+<body class="stage">
 <main id="main">
   <div class="top">
     <img class="logo" src="../fm-logo-reversed.svg" alt="Finesse Marketing" width="1152" height="228">
-    <svg class="signal" viewBox="0 0 52 52" aria-hidden="true" focusable="false">
-      <circle id="ring3" cx="26" cy="26" r="24"/><circle id="ring2" cx="26" cy="26" r="16.5"/><circle id="ring1" cx="26" cy="26" r="9"/>
-      <circle id="core" class="core" cx="26" cy="26" r="3.2"/>
-    </svg>
   </div>
 
+<!-- bx:html -->
+<div class="bx" aria-hidden="true">
+  <svg viewBox="3 3 90 55" preserveAspectRatio="xMaxYMid slice" focusable="false">
+    <g transform="translate(74 37) scale(0.38)">
+      <defs>
+        <mask id="bx-wedge" maskUnits="userSpaceOnUse" x="-110" y="-110" width="220" height="220"><rect x="-110" y="-110" width="220" height="220" fill="#FFFFFF"/><path fill="#000000" stroke="#000000" stroke-width="1.2" d="M100 0C100 55.23 55.23 100 0 100C-55.23 100 -100 55.23 -100 0C-100 -2.04 -99.94 -4.07 -99.82 -6.09Q-88.52 -4.77 -77.22 -3.57C-77.27 -2.39 -77.3 -1.2 -77.3 0C-77.3 42.69 -42.69 77.3 0 77.3C42.69 77.3 77.3 42.69 77.3 0C77.3 -42.69 42.69 -77.3 0 -77.3C-18.18 -77.3 -34.9 -71.02 -48.1 -60.51Q-55.4 -69.23 -62.58 -78.01C-45.44 -91.77 -23.68 -100 0 -100C55.23 -100 100 -55.23 100 0ZM54.5 0C54.5 30.1 30.1 54.5 0 54.5C-30.1 54.5 -54.5 30.1 -54.5 0C-54.5 -0.42 -54.5 -0.84 -54.49 -1.26Q-43.24 -0.17 -31.99 0.81C-31.56 18.11 -17.4 32 0 32C17.67 32 32 17.67 32 0C32 -17.67 17.67 -32 0 -32C-6.93 -32 -13.35 -29.8 -18.59 -26.05Q-26.03 -34.54 -33.36 -43.1C-24.14 -50.25 -12.57 -54.5 0 -54.5C30.1 -54.5 54.5 -30.1 54.5 0Z"/></mask>
+        <clipPath id="bx-a"><rect x="-300" y="-300" width="600" height="300" transform="rotate(21.3)"/></clipPath>
+        <clipPath id="bx-b"><rect x="-300" y="0" width="600" height="300" transform="rotate(21.3)"/></clipPath>
+      </defs>
+      <g class="tgt"><path d="M100 0C100 55.23 55.23 100 0 100C-55.23 100 -100 55.23 -100 0C-100 -2.04 -99.94 -4.07 -99.82 -6.09Q-88.52 -4.77 -77.22 -3.57C-77.27 -2.39 -77.3 -1.2 -77.3 0C-77.3 42.69 -42.69 77.3 0 77.3C42.69 77.3 77.3 42.69 77.3 0C77.3 -42.69 42.69 -77.3 0 -77.3C-18.18 -77.3 -34.9 -71.02 -48.1 -60.51Q-55.4 -69.23 -62.58 -78.01C-45.44 -91.77 -23.68 -100 0 -100C55.23 -100 100 -55.23 100 0ZM54.5 0C54.5 30.1 30.1 54.5 0 54.5C-30.1 54.5 -54.5 30.1 -54.5 0C-54.5 -0.42 -54.5 -0.84 -54.49 -1.26Q-43.24 -0.17 -31.99 0.81C-31.56 18.11 -17.4 32 0 32C17.67 32 32 17.67 32 0C32 -17.67 17.67 -32 0 -32C-6.93 -32 -13.35 -29.8 -18.59 -26.05Q-26.03 -34.54 -33.36 -43.1C-24.14 -50.25 -12.57 -54.5 0 -54.5C30.1 -54.5 54.5 -30.1 54.5 0Z"/></g>
+      <g class="shard sa" clip-path="url(#bx-a)"><g mask="url(#bx-wedge)"><circle r="43.5" stroke-width="23.6"/><circle r="88.9" stroke-width="23.2"/></g></g>
+      <g class="shard sb" clip-path="url(#bx-b)"><g mask="url(#bx-wedge)"><circle r="43.5" stroke-width="23.6"/><circle r="88.9" stroke-width="23.2"/></g></g>
+      <g class="whole"><circle r="43.5" stroke-width="23.4"/><circle r="88.9" stroke-width="23"/></g>
+      <g class="sw"><path d="M-114 -11Q-55 -21.4 0.5 0.2Q-56.7 -3.99 -114 -11Z"/><path d="M-74 -87Q-38.17 -42.54 0.5 0.2Q-51.5 -31.2 -74 -87Z"/></g>
+      <path class="arr" d="M-144.02 -58.81 -131.72 -63.07 -128.45 -69.49 -132.23 -81.95Q-132.3 -82.19 -132.19 -82.41Q-132.07 -82.62 -131.83 -82.7Q-131.6 -82.77 -131.39 -82.66L-109.69 -71.6Q-109.47 -71.49 -109.39 -71.27L-104.4 -57.23L-11.01 -6.29Q-10.8 -6.17 -10.73 -5.93Q-10.66 -5.69 -10.78 -5.47Q-10.89 -5.26 -11.12 -5.19Q-11.34 -5.11 -11.56 -5.22L-107.66 -50.82L-121.96 -46.61Q-122.19 -46.54 -122.4 -46.65L-144.1 -57.71Q-144.32 -57.82 -144.4 -58.06Q-144.47 -58.29 -144.36 -58.52Q-144.25 -58.73 -144.02 -58.81Z"/>
+    </g>
+    <g transform="translate(74 37)"><circle class="ring" r="3"/><g class="cash"></g></g>
+  </svg>
+</div>
+<!-- bx:end -->
   <section id="intro" aria-labelledby="h-offer">
-    <p class="kicker">From John's card</p>
-    <h1 id="h-offer"><span id="offer-headline">A straight answer on your marketing</span><span class="dot">.</span></h1>
-    <p class="lede"><span id="offer-sub">Three quick questions, then I'll show you where I'd start.</span> Want to talk it through? Book a <strong>free <span class="consult-min">20</span>-minute consultation</strong> with me.</p>
-    <ul class="meta"><li>About a minute</li><li>No email needed for your answer</li></ul>
+    <p class="kicker">Oh. You actually scanned it.</p>
+    <h1 id="h-offer"><span id="offer-headline">If I owned your business, this is where I'd start</span><span class="dot">.</span></h1>
+    <p class="lede"><span id="offer-sub">That depends on what you do, who you're after and what's already working. Answer three quick questions and I'll give you my first move.</span></p>
+    <ul class="points">
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle class="d" pathLength="1" cx="24" cy="27" r="16"/><path class="d" pathLength="1" d="M20 5h8M24 5v6M37 13l3 3"/><path class="hand" d="M24 27V17"/></svg><span>About a minute</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><path class="d" pathLength="1" d="M6 12h36v25H6z"/><path class="d" pathLength="1" d="M6 13l18 14 18-14"/><path class="cut" pathLength="1" d="M41 6L8 43"/></svg><span>No email needed</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle class="d" pathLength="1" cx="22" cy="27" r="16"/><circle class="d" pathLength="1" cx="22" cy="27" r="7"/><path class="dart" d="M22 27L41 8M35 7v7h7"/></svg><span>Hundreds of businesses helped</span></li>
+    </ul>
     <noscript><p style="margin-top:1.5rem">This page needs JavaScript for the questions. You can still reach John directly: phone <a href="tel:+61402203092">0402 203 092</a>.</p></noscript>
   </section>
 
@@ -150,7 +266,7 @@ body.look-signal .result-card { border-width: 2px; box-shadow: 0 0 0 6px #1A120B
       <p class="count">Question 1 of 3</p>
       <fieldset>
         <legend><h2 id="q1" tabindex="-1">What would you most like help with?</h2></legend>
-        <div class="opts" data-name="need"></div>
+        <div class="opts two" data-name="need"></div>
       </fieldset>
     </section>
 
@@ -178,21 +294,33 @@ body.look-signal .result-card { border-width: 2px; box-shadow: 0 0 0 6px #1A120B
     </section>
 
     <section class="step" id="s4" data-step="4" aria-labelledby="h-result" hidden>
-      <h2 id="h-result" tabindex="-1">Your starting point<span class="dot">.</span></h2>
+      <h2 id="h-result" tabindex="-1">Here's where I'd start<span class="dot">.</span></h2>
       <div class="result-card fade" aria-live="polite">
-        <p class="caption">Based on your answers, not an audit of your business.</p>
+        <p class="caption">Based on your three answers. I haven't looked at your business yet.</p>
         <h3 id="r-title"></h3>
         <p id="r-why"></p>
-        <p class="label">Try this first</p>
+        <p class="label">Do this first</p>
         <p id="r-check"></p>
-        <p id="r-budget" style="margin-top:0.9rem"></p>
-      </div>
-      <div class="offer">
-        <p>Want a second pair of eyes on it? In a <strong>free <span class="consult-min">20</span>-minute consultation</strong> we'll work out what to check first and whether I can help. By video, or in person in Toowoomba. No obligation.</p>
-        <div class="row">
-          <button type="button" class="btn" id="open-contact">Request my free consultation</button>
-          <button type="button" class="link" data-back="3">Change my answers</button>
+        <div class="offer">
+          <p class="label">Then bring me what you find</p>
+          <p>In a <strong>free <span class="consult-min">20</span>-minute consultation</strong> I'll tell you what I'd do next, and whether you need me at all. By video, by phone or in person in Toowoomba.</p>
+          <div class="row">
+            <button type="button" class="btn" id="open-contact">Request my free consultation</button>
+            <button type="button" class="link" data-back="3">Change my answers</button>
+            <button type="button" class="link" id="keep">Keep this answer</button>
+          </div>
         </div>
+      </div>
+      <aside class="fact" aria-label="Did you know">
+        <p class="label">Did you know?</p>
+        <p id="r-fact"></p>
+        <p class="src">Source: <a id="r-src" target="_blank" rel="noopener"></a></p>
+      </aside>
+      <div class="extra">
+        <p class="label seen">Why I'd start there</p>
+        <p><span id="r-story"></span> <span id="r-known"></span></p>
+        <p class="label seen">On budget</p>
+        <p id="r-budget"></p>
       </div>
     </section>
 
@@ -210,7 +338,7 @@ body.look-signal .result-card { border-width: 2px; box-shadow: 0 0 0 6px #1A120B
       <div class="field" id="phone-wrap" hidden><label for="phone">Phone number</label>
         <input type="tel" id="phone" name="phone" maxlength="20" autocomplete="tel" inputmode="tel" aria-describedby="phone-err"><p class="err" id="phone-err" hidden></p></div>
       <fieldset class="field" aria-describedby="meet-err"><legend class="q">How would you prefer to meet?</legend>
-        <div class="opts" data-name="meet"></div><p class="err" id="meet-err" hidden></p></fieldset>
+        <div class="opts two" data-name="meet"></div><p class="err" id="meet-err" hidden></p></fieldset>
       <fieldset class="field"><legend class="q">Other things you're interested in <span class="opt-label">(optional)</span></legend>
         <div class="opts two" data-name="services"></div></fieldset>
       <div class="field"><label for="link">Website or Google listing link <span class="opt-label">(optional)</span></label>
@@ -231,20 +359,30 @@ body.look-signal .result-card { border-width: 2px; box-shadow: 0 0 0 6px #1A120B
       <div class="done fade">
         <h2 id="h-done" tabindex="-1">Your request has been received<span class="dot">.</span></h2>
         <p>Reference: <span class="ref" id="receipt"></span></p>
-        <p>John will reply personally <span id="reply-by"></span>. Your first move is still above if you'd like to start on it now.</p>
+        <p>John will reply personally <span id="reply-by"></span>. Your first move is still above, so you can start on it now.</p>
+        <p style="margin:0">Save my number and you'll know it's me calling: <a href="john-hewitt.vcf" data-save style="color:var(--paper)">add John to your contacts</a>.</p>
       </div>
     </section>
   </form>
 
+  <section class="why" aria-labelledby="h-why">
+    <h2 id="h-why">The question I always ask<span class="dot">.</span></h2>
+    <blockquote>If this were my business and my money, would I pay for it?</blockquote>
+    <p>If the answer's no, I'll tell you. I've worked with hundreds of businesses across trades, law, health, finance, food and retail, and I was running campaigns long before AI came along.</p>
+    <p>You deal directly with me, start to finish. What you're paying for is my judgement: what to do first, what to leave alone and when to stop spending. The point is a good result for your business, not more hours on the clock or a bill you can't keep up with.</p>
+  </section>
+
   <section class="direct" aria-label="Contact John directly">
     <p>Rather just talk? Contact John directly.</p>
     <div class="row">
-      <a class="btn ghost" href="tel:+61402203092">Call 0402 203 092</a>
-      <button type="button" class="btn ghost" id="email-me" hidden>Email John</button>
+      <a class="btn ghost" data-ic="phone" href="tel:+61402203092">Call 0402 203 092</a>
+      <button type="button" class="btn ghost" data-ic="email" id="email-me" hidden>Email John</button>
+      <a class="btn ghost" data-ic="contact" href="john-hewitt.vcf" data-save>Save my contact</a>
     </div>
   </section>
 </main>
 <footer>
+  <a class="gp" href="https://www.google.com/partners/agency?id=9116427280" target="_blank" rel="noopener"><img src="https://www.gstatic.com/partners/badge/images/2026/PartnerBadgeClickable.svg" width="110" height="105" loading="lazy" referrerpolicy="no-referrer" alt="Google Partner: see Finesse Marketing's profile at Google"></a>
   <p>Finesse Marketing Reporting is my in-house software. It connects to the Google Ads API to build campaigns, apply approved changes and prepare reports, only for the Google Ads accounts my clients have given me access to. Read the <a href="../privacy.html">privacy policy</a>.</p>
   <p>Finesse Marketing is a trading name of J-Money Productions Pty Ltd, ABN 87 641 803 278, Toowoomba QLD.</p>
 </footer>
@@ -252,78 +390,190 @@ body.look-signal .result-card { border-width: 2px; box-shadow: 0 0 0 6px #1A120B
 (function () {
   "use strict";
   // ---- John's two choices live here (one line each) ----
-  var OFFER_HEADLINE = "A straight answer on your marketing";
-  var OFFER_SUB = "Three quick questions, then I'll show you where I'd start.";
+  var OFFER_HEADLINE = "If I owned your business, this is where I'd start";
+  var OFFER_SUB = "That depends on what you do, who you're after and what's already working. Answer three quick questions and I'll give you my first move.";
   var CONSULT_MIN = 20;
   // ---- fixed settings ----
-  var VERSION = "card-1.0";
+  var VERSION = "card-1.5";
   var ENDPOINT = "https://fm-card-intake.logo-site.workers.dev/api/lead";
   var SITEKEY = "0x4AAAAAAG1SWugWlcaH14FZ";
   var started = Date.now();
 
-  var NEEDS = [["google_ads", "Google Ads"], ["meta_ads", "Facebook and Instagram ads"], ["website", "My website"],
-    ["measure", "Knowing what is working"], ["ai", "AI and automation"], ["video", "Video and content"], ["unsure", "Not sure where to start"]];
+  var NEEDS = [["website", "My website"], ["google_ads", "Google Ads"], ["meta_ads", "Facebook and Instagram ads"],
+    ["measure", "Knowing what's working"], ["ai", "AI and automation"],
+    ["video", "Video production"], ["creative", "Ad design and production"], ["social", "Social media content"], ["unsure", "Not sure where to start"]];
   var BIZ = [["trades", "Trades and home services"], ["professional", "Professional services"], ["health", "Health and care"],
     ["retail", "Retail or online store"], ["hospitality", "Hospitality and tourism"], ["b2b", "Business-to-business"],
     ["other", "Something else"], ["planning", "Still planning"]];
   var BUDGET = [["u1k", "Under $1,000"], ["1k", "$1,000 to $2,499"], ["2_5k", "$2,500 to $4,999"], ["5k", "$5,000 or more"], ["unsure", "Not sure yet"]];
-  var MEET = [["video", "Video"], ["in_person", "In person in Toowoomba"], ["decide", "Help me decide"]];
+  var MEET = [["video", "Video call"], ["phone", "Phone call"], ["in_person", "In person (Toowoomba)"], ["decide", "Help me decide"]];
   var REPLY = [["email", "Email"], ["phone", "Phone"]];
 
-  // What a "result" means for each kind of business (used inside the recommendations).
-  var GOAL = { trades: "calls and quote requests", professional: "enquiries and bookings", health: "appointment requests",
-    retail: "sales", hospitality: "bookings", b2b: "quote and meeting requests", other: "enquiries", planning: "enquiries" };
-
-  // The first move per need: rules-based, not an audit (research 2026-12-10, Concept B).
-  function recommend(a) {
-    var g = GOAL[a.biz] || "enquiries", shop = a.biz === "retail", plan = a.biz === "planning", r;
-    switch (a.need) {
-      case "google_ads": r = {
-        title: "Check that Google Ads is counting real " + g + " before you spend more.",
-        why: "Ads learn from whatever you tell them is a result. If the count is off, every bid and budget decision is built on the wrong number.",
-        check: "Put last month's " + g + " from Google Ads next to the ones you actually received. If they don't roughly match, fix that first." }; break;
-      case "meta_ads": r = {
-        title: "Make sure Facebook and Instagram are chasing " + g + ", not cheap clicks.",
-        why: "Meta finds people who do the thing you ask it to optimise for. Ask for clicks and you get clickers, not customers.",
-        check: "Open a campaign and see which result it optimises for, then check that your site actually records that action." }; break;
-      case "website": r = shop ? {
-        title: "Walk the path from a product to a finished checkout, on your phone.",
-        why: "Most visitors arrive on a phone. One slow or confusing step between the product and payment costs more sales than any ad can win back.",
-        check: "Buy something from your own store on your phone and note every point you hesitate." } : {
-        title: "Walk the path from your home page to an enquiry, on your phone.",
-        why: (plan ? "Starting out is the cheapest time to get this right. " : "") + "Most visitors arrive on a phone, and they leave fast if the next step isn't obvious.",
-        check: "Time how long it takes, on your phone, to find your number or enquiry form from the home page." }; break;
-      case "measure": r = {
-        title: "Match the " + g + " your reports show with the ones you really got.",
-        why: "Reports and reality drift apart quietly. Until they agree, you can't tell what is working.",
-        check: "Pick one recent week and count both. The gap tells you where to look." }; break;
-      case "ai": r = {
-        title: "Pick one repetitive job and automate only that.",
-        why: "AI pays off on a task you do every week with the same steps, not as a big project.",
-        check: "List three jobs that eat your week and follow the same steps each time. Start with the most boring one." }; break;
-      case "video": r = {
-        title: "Decide who one video is for and what they should do next.",
-        why: "A clear audience and a single next step beat polish. Most video misses because it tries to speak to everyone.",
-        check: "Write one line: who it's for, and the one action you want them to take after watching." }; break;
-      default: r = {
-        title: plan ? "Get clear on who your first customers are and how they'll find you." : "Start with what's already bringing you " + g + ".",
-        why: "Before choosing channels, it pays to know where the work comes from now, so you build on what works instead of guessing.",
-        check: plan ? "Ask five people who'd buy from you where they'd look for a business like yours." : "Ask your last ten customers how they found you, and write it down." };
+// advice:js (edit sitekit/fm-card/advice.js, then options/build.py --sync)
+  // ---- The answers: one per service and kind of business. t = the first move, w = why, d = the test to run and what it means. ----
+  var ADVICE = {
+    website: {
+      trades: { t: "Put your phone number where a muddy thumb can hit it.", w: "Someone with water coming through the ceiling isn't reading your About page. They want to know if you do this job, if you come to their suburb and if you'll pick up.", d: "Open your site on your phone, outside, using one hand. If those three answers aren't on the first screen, fix that. The redesign can wait." },
+      professional: { t: "Answer the money question before they have to ask it.", w: "People put off calling a lawyer or accountant because they're worried about the bill, and about looking silly. Most sites list services and dodge both.", d: "Write a few lines on what happens in the first meeting, how long it takes and how your fees work. If you hesitate over any of it, so does everyone reading your site." },
+      health: { t: "Give people the answers your front desk gives all day.", w: "Before they book, people want to know if you're taking new patients, what they'll pay and where to park. Those answers are easy to bury.", d: "Ask reception for the five questions they hear most, then look for the answers on your booking page. Whatever's missing is a better first job than new photos." },
+      retail: { t: "Show the postage before the checkout does.", w: "A $12 delivery charge that appears on the last screen feels like a trick, even when it's fair.", d: "Buy something from your own store, on your phone, as a new customer. If the full cost turns up late, fix that before you pay to bring in more visitors." },
+      hospitality: { t: "Get your menu out of that PDF.", w: "People choose where to eat or stay on a phone, sometimes from the footpath. Pinching and zooming around an A4 page isn't much of a welcome.", d: "On your phone, find your hours, your menu or rooms, and how to book. Each should take one tap. Then check your Google listing says the same thing." },
+      b2b: { t: "Write for the person who has to convince the boss.", w: "The person who finds you often isn't the one who signs. They need a page they can forward without having to explain it.", d: "Send your main service page to a customer you trust. Ask if they could have won over their boss with that page alone. What they say is missing is your next edit." },
+      other: { t: "Say what you do in the first line. Plainly.", w: "'Solutions for a better tomorrow' could be a bank, a gym or a funeral home.", d: "Show your home page to a stranger for five seconds, then hide it and ask what you sell. If they can't tell you, change the first line before you change the design." },
+      planning: { t: "Get one page right before you pay for ten.", w: "Before you've had customers, most of a big website is guesswork. You'll rewrite it once you hear what people really ask.", d: "Write one page: what you do, who it's for, why you and how to start. Show it to five likely buyers. The questions they ask are your second draft." }
+    },
+    google_ads: {
+      trades: { t: "Stop paying for people who want to do it themselves.", w: "'How to fix a leaking tap' and 'plumber near me' can both bring up your ad. One is a job. The other is someone on YouTube with a spanner.", d: "Open the search terms report and read the last 30 days. Count the ones you'd happily quote. If it's under half, sort that out before you raise the budget." },
+      professional: { t: "Advertise the problem, not the profession.", w: "'Lawyer' or 'accountant' could mean anything. 'Who gets the house if we separate' is a real person with a real problem tonight.", d: "List the five problems you'd most like to be hired for. Check that each has its own ad and its own page. If they all land on your home page, that's your leak." },
+      health: { t: "Put the money where you've got appointments.", w: "Advertising a practitioner who's booked out for six weeks just creates disappointed phone calls.", d: "Ask reception who has room in the next fortnight, then check which services your ads are pushing. If the two lists don't match, you've found the first fix." },
+      retail: { t: "Find the products that sell well and earn you nothing.", w: "An ad can bring back four dollars for every one you spend and still lose money, if the margin's thin and you're wearing the postage.", d: "List the ten products you spend the most advertising. Write the real profit beside each one. If that column is hard to fill in, start there." },
+      hospitality: { t: "Buy the quiet nights, not the busy ones.", w: "An ad that runs the same all week spends money on Saturday, when you're already full. Tuesday is where an extra table counts.", d: "Mark your quietest sessions for the next month. Check whether your ads treat them any differently. If they don't, you're paying to advertise a full room." },
+      b2b: { t: "Stop paying for job seekers and students.", w: "Ads for a business service also attract people after a job, a definition or a one-off bargain. You pay for those clicks too.", d: "Look through your search terms for words like jobs, salary, course and free. Add up what they cost last month. That's budget you can move to people who might actually buy." },
+      other: { t: "Read what people typed, not just what you bid on.", w: "Google can show your ad for searches you never chose. Some are happy surprises. Some are ridiculous, and you still paid.", d: "Open the search terms report and sort it by cost. Read the five most expensive. If you wouldn't want those people to ring, you know where the money's going." },
+      planning: { t: "Check that people are already searching for it.", w: "Google Ads is good at catching people who are looking. It's a hard way to sell something nobody has thought to search for.", d: "Google what a customer would type, in the area you'll serve. A few advertisers is a good sign. None could mean a gap, or no demand. Find out which before you pay for a click." }
+    },
+    meta_ads: {
+      trades: { t: "Show the job, not the ute.", w: "Nobody opens Facebook hoping to find an electrician. They will stop for a before and after in a suburb they know.", d: "Pick one job from the past month and get the owner's okay. Post the before, the after, the suburb and what went wrong. If locals start commenting, you've found your ad." },
+      professional: { t: "Aim to be remembered, not hired today.", w: "Most people scrolling past don't need a lawyer or accountant this week. When they do, it helps to be a name they've already seen.", d: "Post answers to three questions people are embarrassed to ask. Put a little money behind the one that gets saved or shared. Don't judge it on calls by Friday." },
+      health: { t: "Talk about your clinic, not their condition.", w: "An ad that opens with 'Struggling with anxiety?' can get knocked back. Facebook doesn't want ads that seem to know about someone's health.", d: "Read your ad and take out every line that points at the reader's health. Leave patient reviews out too. If there's nothing left, the ad was never really about your clinic." },
+      retail: { t: "Stop advertising the thing they just bought.", w: "Few things say 'we're not paying attention' like an ad for the boots already on your feet.", d: "Buy something from your own store and watch what your ads show you next. If it's the same product, you're paying to annoy your best customers." },
+      hospitality: { t: "Sell Thursday night, not the restaurant.", w: "'Come and visit us' gives nobody a reason to move. 'Six seats left for Thursday's roast' does, as long as it's true.", d: "Choose one quiet session and one good reason to come. Show it only to people close enough to turn up. Then ask everyone that night how they heard about it." },
+      b2b: { t: "Use it to stay familiar, not to close the deal.", w: "A business buyer can take months to choose a supplier. You want to still be in their head when they finally do.", d: "Ask your next five enquiries whether they'd seen you before they got in touch, and where. If nobody had, you're relying on perfect timing." },
+      other: { t: "Start with the people who already know you.", w: "Someone who's visited your site or bought from you needs far less convincing than a stranger looking at holiday photos.", d: "Count how many people visited, followed or bought in the past year. A decent number is where I'd spend first. If it's tiny, you need a different ad and a different job for it." },
+      planning: { t: "Test the offer before you pay to show it around.", w: "Ads won't rescue an offer people don't want. They just help you find out faster, at your expense.", d: "Post it for free where your future customers already are. If strangers ask questions, put a little money behind that exact post. If it's only your mates liking it, change the offer." }
+    },
+    measure: {
+      trades: { t: "Count the jobs, not the phone calls.", w: "Ten calls can be nine tyre-kickers and one new switchboard. Your ad report just says ten.", d: "For two weeks, write three things beside every call: where they found you, what they wanted and what it was worth. See which source you'd miss if it stopped tomorrow." },
+      professional: { t: "Follow the money past the first appointment.", w: "Two ads can bring in five enquiries each. If one lot become clients and the other lot want free advice, they're not equal.", d: "Take your last 20 new clients. Write how each one found you, with the fee beside it. Then compare that with where your marketing money goes." },
+      health: { t: "Count new patients, not every booking.", w: "If regulars use the same booking button as new patients, your ads can take credit for people who were coming anyway.", d: "For two weeks, have reception mark each booking as new or returning. Compare only the new ones with what you spent. The number might be smaller, but you can trust it." },
+      retail: { t: "Check your reports against the till.", w: "Google and Facebook both mark their own homework, and both like to take credit.", d: "Take one week of real orders. Add up the sales Google and Facebook each claim for that week. If they claim more than you sold, they're counting the same customers twice." },
+      hospitality: { t: "Count bums on seats, not clicks.", w: "Plenty of people check the menu, shut the page and walk in an hour later. Your website report calls that a failure.", d: "For two weeks, have staff ask 'How'd you hear about us?' and keep a tally by the till. Put it beside your reports. The gap is what your marketing does that nobody's counting." },
+      b2b: { t: "Count quotes, not downloads.", w: "Fifty brochure downloads look great in a report. One call from the right company pays the bills.", d: "Take your last ten good jobs and trace each back to the first contact. If your reports can't show you where they started, they're measuring the wrong end." },
+      other: { t: "Ask people. Then check the computer.", w: "Reports see clicks. They miss the mate who recommended you and the sign someone's driven past for three years.", d: "For two weeks, ask everyone who gets in touch how they found you. Put your list beside your reports. Where they disagree is where you're guessing with your money." },
+      planning: { t: "Decide what counts as a win before you open.", w: "It's much easier to count properly from day one than to untangle it a year later.", d: "Finish this sentence: 'It's working if we get...' If you need more than one line, you've got a wish list, not a goal. Pick the one that means money's coming." }
+    },
+    ai: {
+      trades: { t: "Do the quote in the ute, not at the kitchen table.", w: "Talk through the job on your phone before you drive off, and AI can turn it into a tidy draft quote. You check the numbers and send it.", d: "On your next three jobs, record a one-minute rundown: what, where, materials, problems. If they all follow the same pattern, that's your evenings back." },
+      professional: { t: "Stop rewriting the same letter.", w: "First drafts and follow-up emails can start from your own wording instead of a blank page. A person still checks every one.", d: "Find the last ten letters you made by editing an old one. If most share the same bones, start there. Keep client details out of any tool until you know where they go." },
+      health: { t: "Give the front desk its mornings back.", w: "Opening hours, parking, what to bring. Nobody needs a trained receptionist to answer those for the fortieth time.", d: "Tally the phone questions for three days. The ones that need no patient details are the ones to hand over first. Anything clinical stays with a person." },
+      retail: { t: "Let AI handle 'Where's my order?'", w: "That question is a lookup, not a conversation. Helping someone choose the right product is the part people come to you for.", d: "Sort last week's customer emails into piles by question. If one pile towers over the rest, that's your first job to automate, and the hours go back into selling." },
+      hospitality: { t: "Answer the 7pm question at 7pm.", w: "'Do you have a high chair?' and 'Can we bring a cake?' always seem to arrive in the middle of service, when nobody's free.", d: "Go through a week of messages and note how long each one waited. If the same few questions wait the longest, automate those. Keep allergy questions with a person." },
+      b2b: { t: "Get the quote out while they still care.", w: "Quotes stall while someone hunts for specs, old prices and the right template. AI is good at gathering. Your people are good at deciding.", d: "Time your next five quotes from request to sent. Then work out how much of that was actual thinking. The rest is what you'd be buying back." },
+      other: { t: "Get one job off your plate for good.", w: "The prize isn't having AI. It's getting back the hours you spend on work that doesn't need you.", d: "For a week, note every job you do more than twice. Circle the one you could teach a new starter in five minutes, then add up the hours it takes in a year. That's the one." },
+      planning: { t: "Do the job by hand first, then hand it over.", w: "AI is good at repeating something that works. It can't tell you what works before you've done it.", d: "Each time you finish a job you'll do again, jot down the steps. Once they stop changing, that job's ready to hand over. Until then, you're still inventing it." }
+    },
+    video: {
+      trades: { t: "Film the problem, not the company.", w: "'Here's what a dodgy switchboard looks like' is worth watching. 'Family owned since 1998' isn't, even when it's true.", d: "On your next job, film 30 seconds of what you found and why it matters. Get the owner's okay first. If you'd show it to a mate, it's good enough to test." },
+      professional: { t: "Let people meet you before they pay you.", w: "Choosing a lawyer or adviser is partly working out if you'll feel stupid in the room. A video can settle that in under a minute.", d: "Record your answer to the first thing every new client asks. Play it back. If it sounds like a brochure, put the script down and say it like you would across the desk." },
+      health: { t: "Film the front door.", w: "For a nervous patient, the unknown is the hard part: where to park, who says hello, what happens first.", d: "After hours, walk from the car park to the consult room with your phone, with nobody in frame. Under a minute. It could be the most useful video you ever make." },
+      retail: { t: "Show the size, the sound and the awkward bit.", w: "Product photos hide what people really want to know, like how big it is and how fiddly it is to put together.", d: "Read your last 20 returns and complaints. Film one clip that clears up the most common surprise. Put it on the product page before you post it anywhere else." },
+      hospitality: { t: "Film the sizzle, skip the drone.", w: "A drone shows people your roof. Ten seconds of the pan, the pour or the view from the best table shows them why they'd go.", d: "Film three ten-second clips in one service, no talking. Post them on different days, a few hours before people choose dinner. Watch which one brings bookings, not just likes." },
+      b2b: { t: "Film what your sales rep explains on every call.", w: "If someone gives the same ten-minute explanation every week, that's a video. It can do the rounds of the buyer's office without you.", d: "Ask your team which question they're sickest of. Film the answer with the real product or site, and send it with your next five quotes. See who brings it up." },
+      other: { t: "Film the answer you're sick of giving.", w: "If customers keep asking, others are wondering and not asking. I'd take a straight answer over a polished ad about how great you are.", d: "Answer it on your phone in under a minute, standing where you actually work. If it comes out easily, you've got your first video. If it doesn't, fix the message before you pay anyone to film it." },
+      planning: { t: "Film the reason you're starting.", w: "People can't judge your work yet, so let them judge you. That's something a big company can't copy.", d: "In under a minute, say what you're starting and what bugged you enough to do it. Show five people who don't love you. If they ask when you open, keep it." }
+    },
+    creative: {
+      trades: { t: "Cover the logo. Could it be anyone's ad?", w: "A smiling stock-photo tradie could be anyone, anywhere. Your crew on a real job, in a street people recognise, couldn't be.", d: "Line up your last five ads and cover the logo on each. If your competitor could run them tomorrow, you need better photos before you need a new design." },
+      professional: { t: "Lose the handshake photo.", w: "Handshakes, skylines and gavels say 'professional' and nothing else. So does every other firm's ad.", d: "Make two versions of one ad. Lead one with the name of your service, and the other with the question a client asks at midnight. Run both and let people choose." },
+      health: { t: "Show the person, skip the promise.", w: "Big claims about results can get a health business in trouble. A clear photo of who they'll see is safer, and more useful.", d: "Go through your ads for patient reviews, before and afters, and words like 'best' or 'guaranteed'. Flag those first. Then see if there's still a reason to book." },
+      retail: { t: "Change the picture before you change the price.", w: "On a phone, the picture is your shop window. Discounting something people can't make out just makes it cheaper to ignore.", d: "Take one good product and make three ads: on its own, being used, and beside something for scale. Same price, same words. You'll learn something a sale would never tell you." },
+      hospitality: { t: "One dish. Not the whole menu.", w: "Nine dishes, a logo and a phone number is a flyer. One dish, shot properly, makes people hungry.", d: "Pick the thing you're known for and photograph it by a window in daylight. Run it against your usual ad for a fortnight and compare bookings." },
+      b2b: { t: "Put a number in the headline.", w: "'Quality solutions, trusted partner' is wallpaper. 'Back up and running in 48 hours' is a reason to call, if you can prove it.", d: "Ask your three best customers what changed after they hired you. Listen for a time, a cost or a headache that went away. That's your headline." },
+      other: { t: "Make one ad say one thing.", w: "When an ad tries to cover price, quality, service and your history, it's hard to remember any of it.", d: "Show your ad to someone for three seconds and ask what it was for. Whatever they missed needs to be bigger, or gone." },
+      planning: { t: "Write the ad before you design the logo.", w: "If you can't say why someone should pick you in one line, nicer artwork won't rescue it.", d: "Write ten headlines and read them to someone who might really buy. Design around the one that makes them ask a question." }
+    },
+    social: {
+      trades: { t: "Post for homeowners, not other tradies.", w: "Neat cabling gets likes from sparkies. A homeowner wants to know what that burning smell means.", d: "Look at your last ten posts and ask who each one was for. Make the next three for a homeowner: one photo, one warning sign and when to call someone." },
+      professional: { t: "Answer what people are too embarrassed to ask.", w: "'Happy Friday from the team' won't get you hired. 'Do I need a will if I don't own much?' might.", d: "Ask whoever answers your phone for the five questions people ask quietly. That's your next five posts. Keep the answers general, and keep client stories out of it." },
+      health: { t: "Introduce the person behind the door.", w: "It's easier to book with someone you've seen. I'd post a practitioner's face over another awareness-day graphic.", d: "Write three lines on each practitioner: what they do, who they see and something human. If you can't find those on your page today, start there. Leave patient stories out." },
+      retail: { t: "Post the question, not the product.", w: "'New stock in' is news to you. 'Which size do I need?' is what's stopping someone from buying.", d: "Find the five questions people ask before they order. Make each one a post, with the product as the answer. Track which ones sell, not which ones get likes." },
+      hospitality: { t: "Tell them what's on tonight.", w: "A gorgeous photo with no day, no time and no way to book is decoration.", d: "For two weeks, make every post answer three things: what, when and how to book. Compare those nights with the two weeks before." },
+      b2b: { t: "Put a person's name on it.", w: "Company pages tend to sound like company pages. The person who fixed the problem usually tells it better.", d: "Have one person explain a problem they solved this month, in their own words. Post it from them and from the business. See which one starts a conversation." },
+      other: { t: "Take one good idea and use it five times.", w: "Running out of things to post usually means you're binning each idea after one go.", d: "Take the best question a customer asked this month. Make it a photo, a short clip, a list, a story and a reply. Whatever gets people talking is what you make next." },
+      planning: { t: "Show the build, not just the launch.", w: "'We're open' is a cold start. People who watched you set it up already have a reason to come.", d: "Post once a week about what you're making and where you're stuck. If nobody bites after a month, talk to people one by one before you spend on ads." }
+    },
+    unsure: {
+      trades: { t: "Work out which jobs you want more of.", w: "More leads is easy to ask for and easy to regret. Ten small jobs across town can earn you less than one good one around the corner.", d: "List your last ten jobs with the travel, the hours and what you made. Circle the three you'd repeat. If your marketing isn't chasing those, that's where I'd start." },
+      professional: { t: "Look yourself up like a stranger would.", w: "Even a referral will often look you up before they ring. That's where you can lose someone you'd already won.", d: "Google your name and your business name on someone else's phone. If what comes up is thin, old or wrong, fix it before you pay for new leads." },
+      health: { t: "Find out how new patients hear about you.", w: "It's tempting to start by picking a channel. I'd start with how people already find you and make that easier.", d: "For two weeks, have reception ask each new patient and keep a tally. If one answer keeps coming up, put your next dollar there." },
+      retail: { t: "Go back to last year's customers first.", w: "You've already paid to find them once. They know you, and they've handed over a card before.", d: "Count how many people bought once and never came back. If they agreed to hear from you, send something useful, not just a discount. Try that before you go hunting for strangers." },
+      hospitality: { t: "Fix what Google says about you.", w: "Plenty of people see your Google listing and never reach your website. The wrong hours can lose you a table you never knew about.", d: "Search your business on your phone. Check the hours, menu, photos and last five reviews, then reply to the ones you've ignored. It's free, and you can do it today." },
+      b2b: { t: "Ring three customers and ask why they picked you.", w: "The real reason is often not the one on your website.", d: "Ask what was going on when they came looking, who else they considered and what tipped it. If two of them say the same thing, you've got your message." },
+      other: { t: "Work out where your best customers came from.", w: "Most people start by choosing a channel. I'd start with the customers you'd like more of and work backwards.", d: "List your last ten and how each found you. Circle the ones you'd gladly have again. If they share a source, that's where your next dollar goes." },
+      planning: { t: "Name your first ten customers.", w: "'Everyone' is a hard audience to reach on a small budget. Ten real people or businesses is a plan.", d: "Write the ten names down, then ask five where they'd look for someone like you. Same answer? Start there. If they'd just ask a friend, make yourself easy to recommend." }
     }
-    var ads = a.need === "google_ads" || a.need === "meta_ads";
-    if (a.budget === "u1k" || plan) r.budget = "Start small. This first step costs nothing but an hour of your time.";
-    else if (a.budget === "5k") r.budget = ads ? "At this level of spend, a second opinion on what you already pay for is worth having before you add more." : "At this budget, it's worth checking the basics before committing to a bigger build.";
-    else if (a.budget === "unsure") r.budget = "No budget yet is fine. Knowing your starting point makes that decision easier.";
-    else r.budget = "";
-    return r;
+  };
+  // True things about John's work, no client named.
+  var STORY = {
+    website: "I look at what a visitor is trying to do before I look at the design. It keeps the money going to the right job.",
+    google_ads: "I've opened an ad account that showed no sales while the store was taking orders. The ads weren't the problem. Google was counting the wrong thing.",
+    meta_ads: "Some of my clients use Facebook and Instagram only to bring back people who've already shown interest. It's a small job with a clear purpose.",
+    measure: "One client gets most of their new business by phone. Judge their marketing on website forms alone and you'd cut things that work.",
+    ai: "I run my own business this way. Software gathers the numbers, drafts the reports and checks client websites every day. The decisions are still mine.",
+    video: "When I make a video for a client, the words get sorted before the pictures. Good footage can't save a muddled message.",
+    creative: "I make ads and I run them, so I see what happens after the design's approved. Pretty and effective aren't always the same ad.",
+    social: "When I plan posts for a client, I start with what their customers ask. It beats staring at an empty calendar.",
+    unsure: "It's the first thing I'd ask you across a table. The answer tells me more than any report."
+  };
+  var KNOWN = {
+    trades: "I've worked with trades for years, and I care about which calls you get, not just how many.",
+    professional: "I work with lawyers and financial services, where trust comes before the phone call.",
+    health: "I've built websites for health clinics, and I'd rather be careful than clever with health advertising.",
+    retail: "I've worked with online stores and local shops, where the sale is what counts, not the click.",
+    hospitality: "I've worked with food businesses, so I know a quiet Tuesday still has wages to pay.",
+    b2b: "I've worked with specialist contractors, where a handful of the right enquiries beats a pile of the wrong ones.",
+    other: "I've worked with hundreds of businesses across all sorts of industries, so an unusual one won't scare me.",
+    planning: "I started my own business too, so I know the first dollars are the hardest ones to spend."
+  };
+  // Did you know: every figure read at its source on 22-12-2026 (README, "Facts"). s = source shown, u = link.
+  var WS = ["WordStream 2026, US ad campaigns", "https://www.wordstream.com/blog/2026-google-ads-benchmarks"];
+  var FACT = {
+    speed: { f: "In one study, making mobile pages just a tenth of a second faster got 21.6% more people through to the form page on lead generation sites.", s: "Deloitte and 55 for Google, 2020", u: "https://web.dev/case-studies/milliseconds-make-millions" },
+    cart: { f: "About 7 in 10 online shopping carts get abandoned. Leave out the people who were only browsing, and the biggest reason is extra costs like postage.", s: "Baymard Institute, 50 studies", u: "https://baymard.com/lists/cart-abandonment-rate" },
+    recent: { f: "74% of people only care about reviews written in the last three months. Your glowing one from 2022 is a museum piece.", s: "BrightLocal 2026, US survey", u: "https://www.brightlocal.com/research/local-consumer-review-survey/" },
+    twenty: { f: "Nearly half of people (47%) won't use a business with fewer than 20 reviews.", s: "BrightLocal 2026, US survey", u: "https://www.brightlocal.com/research/local-consumer-review-survey/" },
+    five: { f: "Only 9% of people are willing to use a business with five reviews or fewer. Ask your very first customers for one.", s: "BrightLocal 2026, US survey", u: "https://www.brightlocal.com/research/local-consumer-review-survey/" },
+    scroll: { f: "The average Facebook ad built to get clicks gets about 2 for every 100 times it's shown. The other 98 times, people keep scrolling.", s: "WordStream 2026, US ad campaigns", u: "https://www.wordstream.com/blog/facebook-ads-benchmarks-2026" },
+    market: { f: "By one well-known estimate, only 5% of business buyers are ready to buy right now. The other 95% need to remember you later.", s: "Professor John Dawes, Ehrenberg-Bass Institute", u: "https://marketingscience.info/news-and-insights/the-955-rule-is-the-new-6040-rule" },
+    email: { f: "Think a 10% click rate on an email is average? It's 2.6%. For online stores it's 1.7%.", s: "Mailchimp benchmarks, 2023", u: "https://mailchimp.com/resources/email-marketing-benchmarks/" },
+    ai: { f: "44% of small and medium Australian businesses said they were using AI in February 2026. So more than half weren't.", s: "National AI Centre", u: "https://ai.gov.au/news-and-insights/blog/ai-adoption-insights-december-2025-february-2026" },
+    watch: { f: "Asked how they'd most like to learn about a product, 59% of people chose a short video. Only 15% chose an article.", s: "Wyzowl survey, late 2026", u: "https://wyzowl.com/video-marketing-statistics/" },
+    length: { f: "Asked what video length works best, 40% of video marketers said 30 to 60 seconds. Only 4% said three minutes or more.", s: "Wyzowl survey of video marketers, late 2026", u: "https://wyzowl.com/video-marketing-statistics/" },
+    creative: { f: "In a large US study, the ad itself drove 49% of the extra sales. Targeting drove 11%.", s: "NCSolutions, 2023", u: "https://www.circana.com/post/the-right-five-keys-to-unlock-advertising-effectiveness" },
+    reach: { f: "The average Facebook post reaches about 1 in 80 of a page's followers. On Instagram it's about 1 in 30.", s: "Socialinsider, August 2026", u: "https://www.socialinsider.io/blog/social-media-reach/" }
+  };
+  function clicks(n, what) { return { f: "About " + n + " in every 100 clicks on " + what + " turn into a call, an enquiry or a sale. For car repairs it's nearer 16.", s: WS[0], u: WS[1] }; }
+  var FACTS = {
+    website: { retail: FACT.cart, hospitality: FACT.recent, planning: FACT.five, all: FACT.speed },
+    google_ads: { trades: clicks(8, "home improvement search ads"), professional: clicks(6, "legal search ads"), health: clicks(12, "doctors' search ads"), retail: clicks(4, "shopping and gift search ads"),
+      hospitality: clicks(8, "restaurant and food search ads"), b2b: clicks(8, "industrial and commercial search ads"), all: clicks(8, "search ads") },
+    meta_ads: { b2b: FACT.market, all: FACT.scroll },
+    measure: { retail: FACT.email, b2b: FACT.market, hospitality: FACT.recent, all: FACT.email },
+    ai: { all: FACT.ai }, video: { trades: FACT.length, retail: FACT.length, hospitality: FACT.length, other: FACT.length, all: FACT.watch },
+    creative: { all: FACT.creative }, social: { all: FACT.reach },
+    unsure: { professional: FACT.recent, health: FACT.speed, retail: FACT.email, b2b: FACT.market, planning: FACT.five, all: FACT.twenty }
+  };
+  var MONEY = {
+    ads: { u1k: "Keep it to one service, one area and one message. Spread a small budget thin and you won't learn anything from it.", "1k": "Do one platform well and leave the second for later. You need enough going into one place to see if it's working.",
+      "2_5k": "You've got room to test more than one idea. I'd still put most of it behind whatever already works.", "5k": "At this level a small mistake gets expensive quickly. I'd go through what you're already paying for before adding to it." },
+    make: { u1k: "Make one good piece and use it everywhere, instead of five cheap ones you're not proud of.", "1k": "Make a small set that belongs together, so you're not starting from scratch every week.",
+      "2_5k": "Plan one proper shoot day and get weeks of material out of it.", "5k": "Keep some of it back to get the work seen. Great creative nobody sees is an expensive hobby." },
+    ai: { u1k: "Pick one job, get it working and live with it for a month before you touch the next.", "1k": "Put it into one job done properly, with a person checking the results.",
+      "2_5k": "Look for two or three steps that already follow each other. Joining those up is where the time comes back.", "5k": "Map how the work moves through your business first. Automate a messy process and you just get a faster mess.",
+      unsure: "Start with the hours, not the price. Once you know what that job costs you in a year, you'll know what it's worth to be rid of it." },
+    fix: { u1k: "Fix one thing properly. A small budget goes a long way on the right problem and nowhere on five of them.", "1k": "Pick the one job that's holding the others up, and finish it before you start the next.",
+      "2_5k": "There's room to fix this and whatever it uncovers. I'd still do them in that order.", "5k": "That's enough to do something substantial, so settle the plan before anyone starts building." }
+  };
+  function recommend(a) {
+    var c = ADVICE[a.need][a.biz], f = FACTS[a.need], set = { google_ads: "ads", meta_ads: "ads", video: "make", creative: "make", social: "make", ai: "ai" }[a.need] || "fix";
+    var who = a.biz === "health" ? "patient" : (a.biz === "professional" ? "client" : "customer");
+    return { title: c.t, why: c.w, check: c.d, fact: f[a.biz] || f.all, known: KNOWN[a.biz],
+      story: a.need === "meta_ads" && a.biz === "health" ? "" : (a.need === "measure" && a.biz === "retail" ? STORY.google_ads : STORY[a.need]),
+      budget: MONEY[set][a.budget] || "Don't pull a number out of the air. Work out what a new " + who + " is worth to you, then decide what you'd happily pay to get one." };
   }
 
+// advice:end
   var $ = function (id) { return document.getElementById(id); };
-  if (location.hostname !== "finessemarketing.au") {   // design options preview only
-    var look = new URLSearchParams(location.search).get("look");
-    if (look === "paper" || look === "signal") document.body.classList.add("look-" + look);
-    if (look === "paper") document.querySelector(".logo").src = "../fm-logo-colour.svg";
-  }
   var form = $("card-form");
   var state = { need: "", biz: "", budget: "", reply: "", meet: "", services: [], result: "" };
   var sid = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : fallbackUuid();
@@ -348,6 +598,27 @@ body.look-signal .result-card { border-width: 2px; box-shadow: 0 0 0 6px #1A120B
   $("offer-sub").textContent = OFFER_SUB;
   Array.prototype.forEach.call(document.querySelectorAll(".consult-min"), function (n) { n.textContent = String(CONSULT_MIN); });
 
+  // Line icons, drawn for this page (24 by 24, 1.75 stroke).
+  var ICON = {
+    website: "M3 5h18v14H3zM3 9h18M6 7h.01M8.5 7h.01", google_ads: "M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.3 15.3 21 21",
+    meta_ads: "M7 2.500h10v19H7zM11 18.500h2M12 13.2s-3-1.7-3-3.6a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 1.9-3 3.6-3 3.6z", measure: "M4 20h16M7 16v-4M12 16V6M17 16v-7",
+    ai: "M11 4l1.8 5.2L18 11l-5.2 1.8L11 18l-1.8-5.2L4 11l5.2-1.8zM18.5 16v5M16 18.5h5", creative: "M4 20l1-4L16 5l3 3L8 19zM14 7l3 3M13 20h7", social: "M4 5h16v11h-8l-5 4v-4H4zM8 9h8M8 12h5", video: "M3 6h12v12H3zM15 10.5l6-3.5v10l-6-3.5z",
+    unsure: "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15.5 8.5l-2 5-5 2 2-5z",
+    trades: "M14.5 6.5a4 4 0 0 1 5-3l-2.7 2.7 1 1 2.7-2.7a4 4 0 0 1-5.3 5L7 20a2 2 0 0 1-3-3L14.5 8z", professional: "M3 8h18v11H3zM9 8V5h6v3M3 13h18",
+    health: "M9 4h6v5h5v6h-5v5H9v-5H4V9h5z", retail: "M5 8h14l1 12H4zM9 10.500V7a3 3 0 0 1 6 0v3.500", hospitality: "M7 3v7a2 2 0 0 0 2 2v9M5 3v5M9 3v5M9 3v7M17 21v-7h-2.500V8A5 5 0 0 1 17 3z",
+    b2b: "M4 21V5h9v16M13 10h7v11M2.500 21h19M7 9h3M7 13h3M7 17h3M16.500 14h.01M16.500 17.500h.01", other: "M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM17 14v6M14 17h6",
+    planning: "M9 18h6M10 21h4M8.500 15a6 6 0 1 1 7 0v0h-7z",
+    email: "M3 6h18v12H3zM3 7l9 6 9-6", phone: "M6 3h3l1.500 5-2 1.500a12 12 0 0 0 6 6l1.500-2 5 1.500v3a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z",
+    in_person: "M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21zM12 7a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5z", decide: "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15.5 8.5l-2 5-5 2 2-5z",
+    contact: "M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4 21a7 7 0 0 1 10-6.300M18 15v6M15 18h6", go: "M5 12h14M13 6l6 6-6 6"
+  };
+  function icon(k, cls) {
+    var ns = "http://www.w3.org/2000/svg", v = document.createElementNS(ns, "svg"), p = document.createElementNS(ns, "path");
+    v.setAttribute("viewBox", "0 0 24 24"); v.setAttribute("class", cls || "ic"); v.setAttribute("aria-hidden", "true"); v.setAttribute("focusable", "false");
+    p.setAttribute("d", ICON[k]); v.appendChild(p); return v;
+  }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-ic]"), function (b) { b.insertBefore(icon(b.getAttribute("data-ic")), b.firstChild); });
+
   function build(name, list, multi) {
     var box = form.querySelector('.opts[data-name="' + name + '"]');
     list.forEach(function (o) {
@@ -355,20 +626,16 @@ body.look-signal .result-card { border-width: 2px; box-shadow: 0 0 0 6px #1A120B
       var lab = document.createElement("label"); lab.className = "opt" + (multi ? " check" : "");
       var inp = document.createElement("input"); inp.type = multi ? "checkbox" : "radio"; inp.name = name; inp.value = o[0];
       var sp = document.createElement("span"); sp.textContent = o[1];
+      if (!multi && ICON[o[0]]) { sp.className = "pic"; sp.insertBefore(icon(o[0]), sp.firstChild); if (name === "need" || name === "biz") sp.appendChild(icon("go", "ic go")); }
       lab.appendChild(inp); lab.appendChild(sp); box.appendChild(lab);
     });
   }
   build("need", NEEDS); build("biz", BIZ); build("budget", BUDGET); build("reply", REPLY); build("meet", MEET); build("services", NEEDS, true);
 
-  function rings(n) {
-    ["ring3", "ring2", "ring1"].forEach(function (id, i) { $(id).classList.toggle("on", i < n); });
-    $("core").classList.toggle("on", n >= 4);
-  }
   var VISIBLE = { 1: [1], 2: [2], 3: [3], 4: [4], 5: [4, 5], 6: [4, 6] };
   function show(n, focus) {
     for (var i = 1; i <= 6; i++) $("s" + i).hidden = VISIBLE[n].indexOf(i) < 0;
-    document.querySelector(".offer").hidden = n >= 5;
-    rings(Math.min(n - 1, 4));
+    document.querySelector(".offer").hidden = document.querySelector(".extra").hidden = n >= 5;
     if (focus !== false) {
       var h = $("s" + n).querySelector("h2");
       if (h) { h.focus({ preventScroll: true }); $("s" + n).scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); }
@@ -391,18 +658,35 @@ body.look-signal .result-card { border-width: 2px; box-shadow: 0 0 0 6px #1A120B
     if (t.name === "reply") { $("email-wrap").hidden = t.value !== "email"; $("phone-wrap").hidden = t.value !== "phone"; clearErr(t.value === "email" ? "phone" : "email"); clearErr("reply"); }
     if (t.name === "meet") clearErr("meet");
   });
-  function later(fn) { setTimeout(fn, matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 220); }
+  var moving = false;
+  function later(fn) { if (moving) return; moving = true; setTimeout(function () { moving = false; fn(); }, matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 220); }
+  // Back, then the same answer again: no change event fires, so move on from the click (click runs before change, so a new answer never lands here).
+  form.addEventListener("click", function (e) {
+    var t = e.target;
+    if (t.type !== "radio" || state[t.name] !== t.value) return;
+    if (t.name === "need") later(function () { show(2); });
+    if (t.name === "biz" && t.value !== "other") later(function () { budgetQ(); show(3); });
+    if (t.name === "budget") later(reveal);
+  });
+  // Enter in the optional business type box means Continue, not send.
+  $("biz_other").addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); $("biz-next").click(); } });
   $("biz-next").addEventListener("click", function () { track("fm_card_step", { step_id: "biz" }); budgetQ(); show(3); });
   function budgetQ() {
     var ads = state.need === "google_ads" || state.need === "meta_ads";
     $("q3").textContent = ads ? "What could you put toward advertising and management each month?" : "What could you put toward this to start?";
   }
+  function replay() {   // desktop stage only: the target is on screen the whole time, so the arrow lands again with the answer
+    var b = document.querySelector(".bx");
+    if (window.fmBullseye && b && getComputedStyle(b).position === "fixed") window.fmBullseye.play(b);
+  }
   function reveal() {
     var r = recommend(state);
     state.result = state.need + ":" + state.biz;
     $("r-title").textContent = r.title; $("r-why").textContent = r.why; $("r-check").textContent = r.check;
-    $("r-budget").textContent = r.budget; $("r-budget").hidden = !r.budget;
+    $("r-fact").textContent = r.fact.f; $("r-src").textContent = r.fact.s; $("r-src").href = r.fact.u; $("r-story").textContent = r.story; $("r-known").textContent = r.known;
+    $("r-budget").textContent = r.budget;
     show(4);
+    replay();
     track("fm_card_result", { result_category: state.need });
   }
   Array.prototype.forEach.call(document.querySelectorAll("[data-back]"), function (b) {
@@ -419,6 +703,14 @@ body.look-signal .result-card { border-width: 2px; box-shadow: 0 0 0 6px #1A120B
     s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=fmTsReady"; s.async = true; s.defer = true;
     document.head.appendChild(s);
   }
+  // Someone who scanned a card on the go can send the answer to themselves: phone share sheet, or copied to the clipboard.
+  $("keep").addEventListener("click", function () {
+    var b = this, text = $("r-title").textContent + "\n\n" + $("r-why").textContent + "\n\nDo this first: " + $("r-check").textContent + "\n\nJohn Hewitt, Finesse Marketing, 0402 203 092";
+    function say(t) { b.textContent = t; setTimeout(function () { b.textContent = "Keep this answer"; }, 2500); }
+    if (navigator.share) { navigator.share({ title: "Where John would start", text: text }).catch(function () {}); }
+    else if (navigator.clipboard) { navigator.clipboard.writeText(text).then(function () { say("Copied"); }, function () { say("Couldn't copy"); }); }
+    else { say("Couldn't copy"); }
+  });
   $("open-contact").addEventListener("click", function () { show(5); loadTurnstile(); });
 
   var FIELDS = ["name", "business", "reply", "email", "phone", "meet", "link", "note", "turnstile"];
@@ -495,12 +787,15 @@ body.look-signal .result-card { border-width: 2px; box-shadow: 0 0 0 6px #1A120B
     $("receipt").textContent = ref;
     $("reply-by").textContent = state.reply === "phone" ? "by phone" : "by email";
     $("s5").hidden = true; $("s6").hidden = false; $("s4").hidden = false;
-    rings(4);
     var h = $("h-done"); h.focus({ preventScroll: true }); h.scrollIntoView({ block: "start" });
     var key = "fm_card_lead_" + ref;
     try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, "1"); } catch (e) { /* storage off: the done flag still stops repeats on this page */ }
     track("generate_lead", { lead_source: "card" });   // once per receipt, only after the Worker stored it
   }
+
+  Array.prototype.forEach.call(document.querySelectorAll("[data-save]"), function (a) {
+    a.addEventListener("click", function () { track("fm_card_save_contact"); });
+  });
 
   // Contact John directly: the same spam-safe email button as the holding page.
   (function () {
@@ -511,6 +806,50 @@ body.look-signal .result-card { border-width: 2px; box-shadow: 0 0 0 6px #1A120B
 
   track("fm_card_view", { utm_source: utm.source === "card" ? "card" : (utm.source ? "other" : "none") });
 })();
+</script>
+<script>
+// bx:js
+// Bullseye split 1.0: plays every .bx once after load; click or tap plays it again; window.fmBullseye.play(el) from script.
+// data-spill on the .bx element changes what spills out (default "$"; data-spill="" for none).
+(function () {
+  var NS = "http://www.w3.org/2000/svg", still = matchMedia("(prefers-reduced-motion: reduce)");
+  function fill(el) {   // a fixed upward fan, so it looks the same every time; every third one takes the accent colour
+    var g = el.querySelector(".cash"), mark = el.hasAttribute("data-spill") ? el.getAttribute("data-spill") : "$";
+    if (!g || !mark || g.firstChild) return;
+    for (var i = 0; i < 13; i++) {
+      var a = (-170 + i * 160 / 12 + ((i * 37) % 9) - 4) * Math.PI / 180, v = 18 + (i * 7) % 11;
+      var x = Math.cos(a) * v, y = Math.sin(a) * v, t = document.createElementNS(NS, "text"), s = t.style;
+      if (x > 0) x *= 0.55;
+      t.textContent = mark;
+      s.fill = i % 3 === 1 ? "var(--bx-accent)" : "var(--bx-rings)";
+      s.setProperty("--x1", x.toFixed(1) + "px"); s.setProperty("--y1", y.toFixed(1) + "px");
+      s.setProperty("--x2", (x * 1.45).toFixed(1) + "px"); s.setProperty("--y2", (y * 0.5 + 24).toFixed(1) + "px");
+      s.setProperty("--r", ((x < 0 ? -1 : 1) * (25 + (i * 13) % 40)) + "deg");
+      s.setProperty("--d", (0.34 + (i % 4) * 0.035).toFixed(3) + "s"); s.setProperty("--t", (1.05 + (i % 3) * 0.15).toFixed(2) + "s");
+      g.appendChild(t);
+    }
+  }
+  function play(el) {
+    if (still.matches) return;
+    el.classList.remove("pre", "go"); void el.getBoundingClientRect();
+    el.style.setProperty("--bx-start", ".05s"); el.classList.add("go");
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".bx"), function (el) {
+    fill(el);
+    el.addEventListener("click", function () { play(el); });
+    if (still.matches) return;
+    // Arm after load (armed earlier it can sit at frame 0 in Chrome and Edge); after 2.5 s give up and show the finished picture.
+    el.classList.add("pre");
+    var armed = false, arm = function (go) {
+      if (armed) return; armed = true;
+      requestAnimationFrame(function () { requestAnimationFrame(function () { el.classList.remove("pre"); if (go) el.classList.add("go"); }); });
+    };
+    if (document.readyState === "complete") arm(true); else window.addEventListener("load", function () { arm(true); });
+    setTimeout(function () { arm(false); }, 2500);
+  });
+  window.fmBullseye = { play: play };
+})();
+// bx:end
 </script>
 </body>
 </html>
