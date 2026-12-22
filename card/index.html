@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=20261123">
 <link rel="preload" href="../fonts/outfit-wght.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/ibm-plex-sans-wght.woff2" as="font" type="font/woff2" crossorigin>
-<!-- FM card page 1.24 (backlog 2047 and 2249, 22-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
+<!-- FM card page 1.25 (backlog 2047 and 2249, 22-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
      repo J-Money35/finessemarketing.au as /card/index.html. The holding page, its footer and privacy page are separate files. -->
 <style>
 @font-face { font-family: "Outfit"; src: url("../fonts/outfit-wght.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
@@ -426,7 +426,7 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
   var OFFER_SUB = "Answer these three quick questions and I'll give you my first move if I were in your shoes.";
   var CONSULT_MIN = 20;
   // ---- fixed settings ----
-  var VERSION = "card-1.24";
+  var VERSION = "card-1.25";
   document.getElementById("yr").textContent = Math.max(2026, new Date(Date.now() + 36e6).getUTCFullYear());   // Brisbane year, turns over by itself on 1 January
   (function () {
     var el = document.querySelector(".sign");
@@ -851,10 +851,10 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
 </script>
 <script>
 // bx:js
-// Bullseye split 1.2: plays every .bx once after load; click or tap plays it again; window.fmBullseye.play(el) from script.
+// Bullseye split 1.3: plays every .bx once after load; click or tap plays it again; window.fmBullseye.play(el) from script.
 // data-spill on the .bx element changes what spills out (default "$"; data-spill="" for none).
 // Sound (optional): data-bx-sound="file.wav" on the body, made by strike_sounds.py, hit at 0.255 s. On by itself with
-// the first arrow wherever the browser allows sound on load; where it doesn't (most phones), the first tap anywhere fires the arrow and sound.
+// the first arrow wherever the browser allows sound on load; where it doesn't (most phones), the first press anywhere fires the arrow and sound, once.
 (function () {
   var NS = "http://www.w3.org/2000/svg", still = matchMedia("(prefers-reduced-motion: reduce)");
   function fill(el) {   // a fixed upward fan, so it looks the same every time; every third one takes the accent colour
@@ -873,11 +873,14 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
       g.appendChild(t);
     }
   }
-  var url = document.body.getAttribute("data-bx-sound"), AC = window.AudioContext || window.webkitAudioContext, ctx, raw, buf, live, heard = false;
+  var url = document.body.getAttribute("data-bx-sound"), AC = window.AudioContext || window.webkitAudioContext, ctx, raw, buf, live, heard = false, entered = false, last = 0;
   function decode() {
     if (!ctx || !raw || buf) return;
     var r = raw; raw = null;
-    ctx.decodeAudioData(r, function (b) { buf = b; }, function () { url = null; });
+    ctx.decodeAudioData(r, function (b) { buf = b; first(); }, function () { url = null; });
+  }
+  function first() {   // the first arrow went by in silence and the browser has just let sound on: play it once
+    var b = document.querySelector(".bx"); if (b && entered && !heard && Date.now() - last > 600 && buf && ctx.state === "running") play(b);
   }
   function wake() {   // runs inside a tap or key press, the only time a browser lets a page turn sound on
     if (!url || still.matches) return;
@@ -888,11 +891,12 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
     if (!url || !ctx || !buf || ctx.state !== "running" || parseFloat(getComputedStyle(el).getPropertyValue("--bx-pace")) !== 1) return;
     if (live) { try { live.stop(); } catch (e) {} }
     var s = ctx.createBufferSource(), g = ctx.createGain(), lead = wait - (ctx.outputLatency || 0);
-    s.buffer = buf; g.gain.value = 0.41; s.connect(g); g.connect(ctx.destination);
+    s.buffer = buf; g.gain.value = 0.31; s.connect(g); g.connect(ctx.destination);
     s.start(ctx.currentTime + Math.max(0, lead), Math.max(0, -lead)); live = s; heard = true;
   }
   function play(el) {
     if (still.matches) return;
+    last = Date.now();
     var n = 0;
     (function go() {   // on a first tap, hold the arrow up to a quarter second while the sound wakes
       if (!ready() && n++ < 12) { setTimeout(go, 20); return; }
@@ -903,17 +907,12 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
   if (!AC || !window.fetch || still.matches) url = null;
   if (url) {
     fetch(url).then(function (r) { if (!r.ok) throw new Error("sound"); return r.arrayBuffer(); }).then(function (a) { raw = a; decode(); }).catch(function () { url = null; });
-    try { ctx = new AC(); } catch (e) { url = null; }   // runs by itself where the browser allows sound on load
-    ["pointerup", "click", "keydown"].forEach(function (n) { document.addEventListener(n, wake, true); });
-    var tapped = false;
-    document.addEventListener("click", function (e) {   // still silent: the first tap anywhere fires it (links go where they go; the target has its own click)
-      if (heard || tapped || !url || (e.target.closest && e.target.closest("a, .bx"))) return;
-      var b = document.querySelector(".bx"); if (b) { tapped = true; play(b); }
-    });
+    try { ctx = new AC(); ctx.onstatechange = first; } catch (e) { url = null; }   // runs by itself where the browser allows sound on load
+    ["pointerdown", "pointerup", "touchend", "click", "keydown"].forEach(function (n) { document.addEventListener(n, wake, true); });
   }
   Array.prototype.forEach.call(document.querySelectorAll(".bx"), function (el) {
     fill(el);
-    el.addEventListener("click", function () { play(el); });
+    el.addEventListener("click", function () { if (Date.now() - last > 600) play(el); });   // the press may have fired it already
     if (still.matches) return;
     // Arm after load (armed earlier it can sit at frame 0 in Chrome and Edge); after 2.5 s give up and show the finished picture.
     el.classList.add("pre");
@@ -921,7 +920,7 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
       if (armed) return; armed = true;
       var n = 0; (function wait() {   // sound allowed but still loading: hold the arrow up to 0.6 s for it
         if (go && url && ctx && ctx.state === "running" && !buf && n++ < 30) { setTimeout(wait, 20); return; }
-        requestAnimationFrame(function () { requestAnimationFrame(function () { el.classList.remove("pre"); if (go) { el.classList.add("go"); sound(el, parseFloat(getComputedStyle(el).getPropertyValue("--bx-start")) || 0); } }); });
+        requestAnimationFrame(function () { requestAnimationFrame(function () { el.classList.remove("pre"); entered = true; if (go) { el.classList.add("go"); sound(el, parseFloat(getComputedStyle(el).getPropertyValue("--bx-start")) || 0); } }); });
       })();
     };
     if (document.readyState === "complete") arm(true); else window.addEventListener("load", function () { arm(true); });
