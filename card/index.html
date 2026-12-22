@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=20261123">
 <link rel="preload" href="../fonts/outfit-wght.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/ibm-plex-sans-wght.woff2" as="font" type="font/woff2" crossorigin>
-<!-- FM card page 1.20 (backlog 2047 and 2249, 22-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
+<!-- FM card page 1.21 (backlog 2047 and 2249, 22-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
      repo J-Money35/finessemarketing.au as /card/index.html. The holding page, its footer and privacy page are separate files. -->
 <style>
 @font-face { font-family: "Outfit"; src: url("../fonts/outfit-wght.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
@@ -385,7 +385,7 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
   <section class="why" aria-labelledby="h-why">
     <h2 id="h-why">The question I always ask<span class="dot">.</span></h2>
     <blockquote>If this were my business and my money, would I pay for it?</blockquote>
-    <p>If the answer's no, you better believe I'll straight up tell you. I'm not going to go ahead and spend your money on something I know is going to be dead on arrival.</p>
+    <p>If the answer's no, you better believe I'll straight up tell you. I map out where the spend is heading before it starts, and I won't put your money into something I can see will never break even.</p>
     <p>Since starting Finesse Marketing over 10 years ago, I've worked with hundreds of businesses across trades, law, health, finance, food and retail. I was running paid campaigns long before AI came along. I've seen money well spent, and I've seen plenty of it wasted.</p>
     <p>What you're paying for is my judgement: what to do first, what to leave alone and when to stop spending (and, more often than you'd think, whether to start at all). It comes from years of hands-on, frontline experience, with business owners here and interstate trusting me with their marketing and business development.</p>
     <p>It's something I've inherently known from day one: my business only does well if yours does. <strong class="mark">That's why I treat my clients' money like it's my own.</strong></p>
@@ -403,7 +403,7 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
 </main>
 <footer>
   <a class="gp" href="https://www.google.com/partners/agency?id=9116427280" target="_blank" rel="noopener"><img src="https://www.gstatic.com/partners/badge/images/2026/PartnerBadgeClickable.svg" width="110" height="105" loading="lazy" referrerpolicy="no-referrer" alt="Google Partner: see Finesse Marketing's profile at Google"></a>
-  <p>&copy; 2027 Finesse Marketing, a trading name of J-Money Productions Pty Ltd, ABN 87 641 803 278, Toowoomba QLD. <a href="../privacy.html">Read the privacy policy</a>.</p>
+  <p>&copy; <span id="yr">2026</span> Finesse Marketing, a trading name of J-Money Productions Pty Ltd, ABN 87 641 803 278, Toowoomba QLD. <a href="../privacy.html">Read the privacy policy</a>.</p>
 </footer>
 <script>
 (function () {
@@ -413,7 +413,8 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
   var OFFER_SUB = "Answer these three quick questions and I'll give you my first move if I were in your shoes.";
   var CONSULT_MIN = 20;
   // ---- fixed settings ----
-  var VERSION = "card-1.20";
+  var VERSION = "card-1.21";
+  document.getElementById("yr").textContent = Math.max(2026, new Date(Date.now() + 36e6).getUTCFullYear());   // Brisbane year, turns over by itself on 1 January
   (function () {
     var el = document.querySelector(".sign");
     if (!el || !window.IntersectionObserver || !window.matchMedia || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
