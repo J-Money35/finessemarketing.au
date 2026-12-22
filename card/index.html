@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=20261123">
 <link rel="preload" href="../fonts/outfit-wght.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/ibm-plex-sans-wght.woff2" as="font" type="font/woff2" crossorigin>
-<!-- FM card page 1.12 (backlog 2047 and 2249, 22-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
+<!-- FM card page 1.13 (backlog 2047 and 2249, 22-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
      repo J-Money35/finessemarketing.au as /card/index.html. The holding page, its footer and privacy page are separate files. -->
 <style>
 @font-face { font-family: "Outfit"; src: url("../fonts/outfit-wght.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
@@ -396,14 +396,14 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
   var OFFER_SUB = "Of course, it all depends on who you are, what you do, who you're after, and what has and hasn't been working. Answer three quick questions and I'll give you my first move.";
   var CONSULT_MIN = 20;
   // ---- fixed settings ----
-  var VERSION = "card-1.12";
+  var VERSION = "card-1.13";
   var ENDPOINT = "https://fm-card-intake.logo-site.workers.dev/api/lead";
   var SITEKEY = "0x4AAAAAAG1SWugWlcaH14FZ";
   var started = Date.now();
 
   var NEEDS = [["website", "My website"], ["google_ads", "Google Ads"], ["meta_ads", "Facebook and Instagram ads"],
     ["measure", "Knowing what's working"], ["ai", "AI and automation"],
-    ["video", "Video production"], ["creative", "Ad design and production"], ["social", "Social media content"], ["unsure", "Not sure where to start"]];
+    ["video", "Video content"], ["creative", "Ad design and production"], ["social", "Social media content"], ["unsure", "Not sure where to start"]];
   var BIZ = [["trades", "Trades and home services"], ["professional", "Professional services"], ["health", "Health and care"],
     ["retail", "Retail or online store"], ["hospitality", "Hospitality and tourism"], ["b2b", "Business-to-business"],
     ["other", "Something else"], ["planning", "Still planning"]];
