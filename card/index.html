@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=20261123">
 <link rel="preload" href="../fonts/outfit-wght.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/ibm-plex-sans-wght.woff2" as="font" type="font/woff2" crossorigin>
-<!-- FM card page 1.8 (backlog 2047 and 2249, 22-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
+<!-- FM card page 1.9 (backlog 2047 and 2249, 22-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
      repo J-Money35/finessemarketing.au as /card/index.html. The holding page, its footer and privacy page are separate files. -->
 <style>
 @font-face { font-family: "Outfit"; src: url("../fonts/outfit-wght.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
@@ -304,7 +304,7 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
         <p id="r-check"></p>
         <div class="offer">
           <p class="label">Then bring me what you find</p>
-          <p>In a <strong>free <span class="consult-min">20</span>-minute consultation</strong> I'll tell you what I'd do next, and whether you need me at all. By video, by phone or in person in Toowoomba.</p>
+          <p>In a <strong>free <span class="consult-min">20</span>-minute consultation</strong> I'll tell you what I'd do next, and whether now's the right time to invest in it. By video, by phone or in person in Toowoomba.</p>
           <div class="row">
             <button type="button" class="btn" id="open-contact">Request my free consultation</button>
             <button type="button" class="link" data-back="3">Change my answers</button>
@@ -395,7 +395,7 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
   var OFFER_SUB = "That depends on what you do, who you're after and what's already working. Answer three quick questions and I'll give you my first move.";
   var CONSULT_MIN = 20;
   // ---- fixed settings ----
-  var VERSION = "card-1.8";
+  var VERSION = "card-1.9";
   var ENDPOINT = "https://fm-card-intake.logo-site.workers.dev/api/lead";
   var SITEKEY = "0x4AAAAAAG1SWugWlcaH14FZ";
   var started = Date.now();
@@ -448,7 +448,7 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
       professional: { t: "Follow the money past the first appointment.", w: "Two ads can bring in five enquiries each. If one lot become clients and the other lot want free advice, they're not equal.", d: "Take your last 20 new clients. Write how each one found you, with the fee beside it. Then compare that with where your marketing money goes." },
       health: { t: "Count new patients, not every booking.", w: "If regulars use the same booking button as new patients, your ads can take credit for people who were coming anyway.", d: "For two weeks, have reception mark each booking as new or returning. Compare only the new ones with what you spent. The number might be smaller, but you can trust it." },
       retail: { t: "Check your reports against the till.", w: "Google and Facebook both mark their own homework, and both like to take credit.", d: "Take one week of real orders. Add up the sales Google and Facebook each claim for that week. If they claim more than you sold, they're counting the same customers twice." },
-      hospitality: { t: "Count bums on seats, not clicks.", w: "Plenty of people check the menu, shut the page and walk in an hour later. Your website report calls that a failure.", d: "For two weeks, have staff ask 'How'd you hear about us?' and keep a tally by the till. Put it beside your reports. The gap is what your marketing does that nobody's counting." },
+      hospitality: { t: "Count butts on seats, not clicks.", w: "Plenty of people check the menu, shut the page and walk in an hour later. Your website report calls that a failure.", d: "For two weeks, have staff ask 'How'd you hear about us?' and keep a tally by the till. Put it beside your reports. The gap is what your marketing does that nobody's counting." },
       b2b: { t: "Count quotes, not downloads.", w: "Fifty brochure downloads look great in a report. One call from the right company pays the bills.", d: "Take your last ten good jobs and trace each back to the first contact. If your reports can't show you where they started, they're measuring the wrong end." },
       other: { t: "Ask people. Then check the computer.", w: "Reports see clicks. They miss the mate who recommended you and the sign someone's driven past for three years.", d: "For two weeks, ask everyone who gets in touch how they found you. Put your list beside your reports. Where they disagree is where you're guessing with your money." },
       planning: { t: "Decide what counts as a win before you open.", w: "It's much easier to count properly from day one than to untangle it a year later.", d: "Finish this sentence: 'It's working if we get...' If you need more than one line, you've got a wish list, not a goal. Pick the one that means money's coming." }
@@ -560,9 +560,9 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
     make: { u1k: "Make one good piece and use it everywhere, instead of five cheap ones you're not proud of.", "1k": "Make a small set that belongs together, so you're not starting from scratch every week.",
       "2_5k": "Plan one proper shoot day and get weeks of material out of it.", "5k": "Keep some of it back to get the work seen. Great creative nobody sees is an expensive hobby." },
     ai: { u1k: "Pick one job, get it working and live with it for a month before you touch the next.", "1k": "Put it into one job done properly, with a person checking the results.",
-      "2_5k": "Look for two or three steps that already follow each other. Joining those up is where the time comes back.", "5k": "Map how the work moves through your business first. Automate a messy process and you just get a faster mess.",
+      "2_5k": "Look for two or three tasks that always happen one after the other, then have AI run them as one. That's where you get your time back.", "5k": "Map how the work moves through your business first. Automate a messy process and you just get a faster mess.",
       unsure: "Start with the hours, not the price. Once you know what that job costs you in a year, you'll know what it's worth to be rid of it." },
-    fix: { u1k: "Fix one thing properly. A small budget goes a long way on the right problem and nowhere on five of them.", "1k": "Pick the one job that's holding the others up, and finish it before you start the next.",
+    fix: { u1k: "Fix one thing properly. Spread a small budget over five problems and you won't solve any of them.", "1k": "That's enough to fix one thing properly. Start with whatever's losing you the most customers, get it sorted, then move on to the next.",
       "2_5k": "There's room to fix this and whatever it uncovers. I'd still do them in that order.", "5k": "That's enough to do something substantial, so settle the plan before anyone starts building." }
   };
   function recommend(a) {
