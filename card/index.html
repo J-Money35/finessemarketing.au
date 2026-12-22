@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=20261123">
 <link rel="preload" href="../fonts/outfit-wght.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/ibm-plex-sans-wght.woff2" as="font" type="font/woff2" crossorigin>
-<!-- FM card page 1.21 (backlog 2047 and 2249, 22-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
+<!-- FM card page 1.22 (backlog 2047 and 2249, 22-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
      repo J-Money35/finessemarketing.au as /card/index.html. The holding page, its footer and privacy page are separate files. -->
 <style>
 @font-face { font-family: "Outfit"; src: url("../fonts/outfit-wght.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
@@ -180,6 +180,7 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
    States: no class = finished picture (also reduced motion and no script); .pre = whole target, waiting; .go = playing. */
 .bx { --bx-start: .3s; --bx-pace: 1; --bx-accent: #ED741A; --bx-rings: #FFFFFF; overflow: hidden; }
 .bx svg { display: block; width: 100%; height: 100%; }
+.bx .hit { fill: none; stroke: none; pointer-events: all; cursor: pointer; }   /* the whole target takes the click, gaps between the rings too */
 .bx .arr, .bx .sw path, .bx .tgt { transform-origin: 0 0; }
 .bx .arr, .bx .sw path { fill: var(--bx-accent); }
 .bx .tgt path { fill: var(--bx-rings); }
@@ -217,8 +218,8 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
 @media (min-width: 40rem) and (max-height: 33.9rem) { .bx { aspect-ratio: auto; height: 56vh; } .bx svg { width: auto; aspect-ratio: 90 / 55; margin-left: auto; } main { padding-top: 1.25rem; } .top { margin-bottom: 1rem; } }
 .why { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .why blockquote { text-wrap: balance; margin: 0 0 1rem; padding-left: 1rem; border-left: 3px solid var(--orange); font-family: "Outfit", Arial, sans-serif; font-weight: 500; font-size: 1.375rem; line-height: 1.3; color: var(--paper); }
-/* phones: the first arrow after a scan is silent (browsers allow sound only after a tap), so say where the sound is */
-@media (max-width: 63.99rem) and (prefers-reduced-motion: no-preference) {
+/* the first arrow is silent (browsers allow sound only after a tap), so say where the sound is */
+@media (prefers-reduced-motion: no-preference) {
   .bx { position: relative; }
   .bx::after { content: "Tap the target. Sound on."; position: absolute; left: 1.25rem; bottom: 0.2rem; width: 7rem; color: var(--muted); font-size: 0.875rem; line-height: 1.35; opacity: 0; pointer-events: none; animation: hint 0.5s ease-out 2.6s forwards; }
   .bx.tapped::after { display: none; }
@@ -231,6 +232,7 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
   body.stage footer { margin: 0 0 0 max(4vw, calc(50vw - 46rem)); padding-left: 0; padding-right: 0; }
   body.stage h1 { font-size: clamp(2.6rem, 3.6vw, 3.9rem); }
   body.stage .bx { position: fixed; inset: 0 0 0 auto; width: 54vw; height: auto; aspect-ratio: auto; margin: 0; border: 0; border-radius: 0; overflow: visible; pointer-events: none; z-index: 2; }
+  body.stage .bx::after { content: "Click the target. Sound on."; left: 12%; bottom: 20vh; width: auto; font-size: 1rem; }
   body.stage .bx svg { position: absolute; right: 0; top: 50%; height: auto; aspect-ratio: 90 / 55; transform: translateY(-58%); overflow: visible; }
   body.wide .bx { width: 100vw; height: 31rem; aspect-ratio: auto; margin: 0 0 2.5rem calc(50% - 50vw); border: 0; border-radius: 0; }
   body.wide .bx svg { width: 48rem; height: 29.3rem; margin-top: 2.6rem; margin-left: calc(50vw - 37.9rem); overflow: visible; }
@@ -261,6 +263,7 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
       <g class="whole"><circle r="43.5" stroke-width="23.4"/><circle r="88.9" stroke-width="23"/></g>
       <g class="sw"><path d="M-114 -11Q-55 -21.4 0.5 0.2Q-56.7 -3.99 -114 -11Z"/><path d="M-74 -87Q-38.17 -42.54 0.5 0.2Q-51.5 -31.2 -74 -87Z"/></g>
       <path class="arr" d="M-144.02 -58.81 -131.72 -63.07 -128.45 -69.49 -132.23 -81.95Q-132.3 -82.19 -132.19 -82.41Q-132.07 -82.62 -131.83 -82.7Q-131.6 -82.77 -131.39 -82.66L-109.69 -71.6Q-109.47 -71.49 -109.39 -71.27L-104.4 -57.23L-11.01 -6.29Q-10.8 -6.17 -10.73 -5.93Q-10.66 -5.69 -10.78 -5.47Q-10.89 -5.26 -11.12 -5.19Q-11.34 -5.11 -11.56 -5.22L-107.66 -50.82L-121.96 -46.61Q-122.19 -46.54 -122.4 -46.65L-144.1 -57.71Q-144.32 -57.82 -144.4 -58.06Q-144.47 -58.29 -144.36 -58.52Q-144.25 -58.73 -144.02 -58.81Z"/>
+      <circle class="hit" r="100"/>
     </g>
     <g transform="translate(74 37)"><circle class="ring" r="3"/><g class="cash"></g></g>
   </svg>
@@ -413,7 +416,7 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
   var OFFER_SUB = "Answer these three quick questions and I'll give you my first move if I were in your shoes.";
   var CONSULT_MIN = 20;
   // ---- fixed settings ----
-  var VERSION = "card-1.21";
+  var VERSION = "card-1.22";
   document.getElementById("yr").textContent = Math.max(2026, new Date(Date.now() + 36e6).getUTCFullYear());   // Brisbane year, turns over by itself on 1 January
   (function () {
     var el = document.querySelector(".sign");
@@ -671,7 +674,9 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
     }
   }
   var anyStart = false;
+  var heard = false;
   form.addEventListener("change", function (e) {
+    if (!heard) { heard = true; if (!document.querySelector(".bx.tapped")) replay(); }   // desktop: the first answer is the first click, so the arrow lands with its sound
     var t = e.target;
     if (!anyStart && t.name === "need") { anyStart = true; track("fm_card_start"); }
     if (t.name === "services") { state.services = Array.prototype.map.call(form.querySelectorAll('input[name=services]:checked'), function (x) { return x.value; }); return; }
