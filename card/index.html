@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=20261123">
 <link rel="preload" href="../fonts/outfit-wght.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/ibm-plex-sans-wght.woff2" as="font" type="font/woff2" crossorigin>
-<!-- FM card page 1.25 (backlog 2047 and 2249, 22-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
+<!-- FM card page 1.26 (backlog 2047 and 2249, 22-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
      repo J-Money35/finessemarketing.au as /card/index.html. The holding page, its footer and privacy page are separate files. -->
 <style>
 @font-face { font-family: "Outfit"; src: url("../fonts/outfit-wght.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
@@ -65,7 +65,9 @@ p strong { color: var(--paper); font-weight: 600; }
 .step { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); scroll-margin-top: 0.75rem; }
 .count { font-family: "Outfit", Arial, sans-serif; font-size: 0.875rem; color: var(--muted); margin: 0 0 0.5rem; }
 fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
-legend { padding: 0; }
+legend { padding: 0 0 1rem; }   /* the gap is padding: Safari drops margins at the bottom of a legend */
+legend h2 { margin: 0; }
+legend.q { padding-bottom: 0.4rem; }
 .opts { display: grid; gap: 0.6rem; }
 @media (min-width: 34rem) { .opts.two { grid-template-columns: 1fr 1fr; } }
 .opt { position: relative; display: block; }
@@ -107,6 +109,7 @@ legend { padding: 0; }
 .fact .src a { color: var(--ink); }
 .field { margin: 0 0 1.15rem; }
 .field label, .field .q { display: block; font-weight: 600; color: var(--paper); margin-bottom: 0.4rem; font-size: 1rem; }
+.field legend.q { margin-bottom: 0; }
 .field .opt-label { font-weight: 400; color: var(--muted); }
 input[type=text], input[type=email], input[type=tel], input[type=url], textarea {
   width: 100%; min-height: 3.1rem; padding: 0.75rem 0.9rem; border-radius: 0.7rem; border: 1px solid var(--charcoal);
@@ -426,7 +429,7 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
   var OFFER_SUB = "Answer these three quick questions and I'll give you my first move if I were in your shoes.";
   var CONSULT_MIN = 20;
   // ---- fixed settings ----
-  var VERSION = "card-1.25";
+  var VERSION = "card-1.26";
   document.getElementById("yr").textContent = Math.max(2026, new Date(Date.now() + 36e6).getUTCFullYear());   // Brisbane year, turns over by itself on 1 January
   (function () {
     var el = document.querySelector(".sign");
