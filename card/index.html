@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=20261123">
 <link rel="preload" href="../fonts/outfit-wght.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/ibm-plex-sans-wght.woff2" as="font" type="font/woff2" crossorigin>
-<!-- FM card page 1.22 (backlog 2047 and 2249, 22-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
+<!-- FM card page 1.23 (backlog 2047 and 2249, 22-12-2026). Source: Meridian sitekit/fm-card/page/index.html; deployed to the GitHub Pages
      repo J-Money35/finessemarketing.au as /card/index.html. The holding page, its footer and privacy page are separate files. -->
 <style>
 @font-face { font-family: "Outfit"; src: url("../fonts/outfit-wght.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
@@ -134,6 +134,14 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
 /* Google's badge, their own snippet: never recoloured, 100 px or taller, half its height clear all round. */
 .gp { display: block; width: 110px; margin: 53px 0; transition: transform .2s ease; }
 .gp img { display: block; width: 110px; height: auto; }
+.badges { display: flex; flex-wrap: wrap; align-items: center; column-gap: 53px; margin: 53px 0; row-gap: 53px; }
+.badges .gp { margin: 0; flex: none; }
+.soc { display: grid; grid-template-columns: repeat(3, 2.75rem); gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+.soc a { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 1px solid var(--line); border-radius: 50%; transition: transform .2s ease, background-color .2s ease, border-color .2s ease; }
+.soc svg { width: 1.15rem; height: 1.15rem; fill: var(--orange); transition: fill .2s ease; }
+.soc a:hover, .soc a:focus-visible { background: var(--orange); border-color: var(--orange); transform: translateY(-3px); }
+.soc a:hover svg, .soc a:focus-visible svg { fill: #000; }
+@media (min-width: 30rem) and (max-width: 63.99rem), (min-width: 76rem) { .soc { grid-template-columns: repeat(5, 2.75rem); } }
 .sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 @media (min-width: 48rem) { main { padding-top: 3.5rem; } .top { margin-bottom: 3rem; } }
 .ic { width: 1.35rem; height: 1.35rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s ease, color .2s ease, opacity .2s ease; }
@@ -218,13 +226,6 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
 @media (min-width: 40rem) and (max-height: 33.9rem) { .bx { aspect-ratio: auto; height: 56vh; } .bx svg { width: auto; aspect-ratio: 90 / 55; margin-left: auto; } main { padding-top: 1.25rem; } .top { margin-bottom: 1rem; } }
 .why { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .why blockquote { text-wrap: balance; margin: 0 0 1rem; padding-left: 1rem; border-left: 3px solid var(--orange); font-family: "Outfit", Arial, sans-serif; font-weight: 500; font-size: 1.375rem; line-height: 1.3; color: var(--paper); }
-/* the first arrow is silent (browsers allow sound only after a tap), so say where the sound is */
-@media (prefers-reduced-motion: no-preference) {
-  .bx { position: relative; }
-  .bx::after { content: "Tap the target. Sound on."; position: absolute; left: 1.25rem; bottom: 0.2rem; width: 7rem; color: var(--muted); font-size: 0.875rem; line-height: 1.35; opacity: 0; pointer-events: none; animation: hint 0.5s ease-out 2.6s forwards; }
-  .bx.tapped::after { display: none; }
-  @keyframes hint { to { opacity: 1; } }
-}
 /* desktop stage: the target takes the right of the window and stays put, the questions scroll on the left */
 @media (min-width: 64rem) and (min-height: 34rem) {
   body.stage main { max-width: none; margin: 0; padding: 3rem 0 2.5rem max(4vw, calc(50vw - 46rem)); }
@@ -232,7 +233,6 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
   body.stage footer { margin: 0 0 0 max(4vw, calc(50vw - 46rem)); padding-left: 0; padding-right: 0; }
   body.stage h1 { font-size: clamp(2.6rem, 3.6vw, 3.9rem); }
   body.stage .bx { position: fixed; inset: 0 0 0 auto; width: 54vw; height: auto; aspect-ratio: auto; margin: 0; border: 0; border-radius: 0; overflow: visible; pointer-events: none; z-index: 2; }
-  body.stage .bx::after { content: "Click the target. Sound on."; left: 12%; bottom: 20vh; width: auto; font-size: 1rem; }
   body.stage .bx svg { position: absolute; right: 0; top: 50%; height: auto; aspect-ratio: 90 / 55; transform: translateY(-58%); overflow: visible; }
   body.wide .bx { width: 100vw; height: 31rem; aspect-ratio: auto; margin: 0 0 2.5rem calc(50% - 50vw); border: 0; border-radius: 0; }
   body.wide .bx svg { width: 48rem; height: 29.3rem; margin-top: 2.6rem; margin-left: calc(50vw - 37.9rem); overflow: visible; }
@@ -405,7 +405,17 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
   </section>
 </main>
 <footer>
-  <a class="gp" href="https://www.google.com/partners/agency?id=9116427280" target="_blank" rel="noopener"><img src="https://www.gstatic.com/partners/badge/images/2026/PartnerBadgeClickable.svg" width="110" height="105" loading="lazy" referrerpolicy="no-referrer" alt="Google Partner: see Finesse Marketing's profile at Google"></a>
+  <div class="badges">
+    <a class="gp" href="https://www.google.com/partners/agency?id=9116427280" target="_blank" rel="noopener"><img src="https://www.gstatic.com/partners/badge/images/2026/PartnerBadgeClickable.svg" width="110" height="105" loading="lazy" referrerpolicy="no-referrer" alt="Google Partner: see Finesse Marketing's profile at Google"></a>
+  <!-- icons: Font Awesome Free 6.5.1 (CC BY 4.0, fontawesome.com); Bluesky from Simple Icons (CC0) -->
+  <ul class="soc" aria-label="Finesse Marketing on social media">
+    <li><a href="https://www.facebook.com/FinesseMarketing.AU" target="_blank" rel="noopener" aria-label="Finesse Marketing on Facebook"><svg viewBox="0 0 320 512" aria-hidden="true"><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"/></svg></a></li>
+    <li><a href="https://www.instagram.com/finessemarketing.au/" target="_blank" rel="noopener" aria-label="Finesse Marketing on Instagram"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a></li>
+    <li><a href="https://www.linkedin.com/company/finessemarketingau/" target="_blank" rel="noopener" aria-label="Finesse Marketing on LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></a></li>
+    <li><a href="https://x.com/FinesseMktgAU" target="_blank" rel="noopener" aria-label="Finesse Marketing on X"><svg viewBox="0 0 512 512" aria-hidden="true"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg></a></li>
+    <li><a href="https://bsky.app/profile/finessemarketing.au" target="_blank" rel="noopener" aria-label="Finesse Marketing on Bluesky"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg></a></li>
+  </ul>
+  </div>
   <p>&copy; <span id="yr">2026</span> Finesse Marketing, a trading name of J-Money Productions Pty Ltd, ABN 87 641 803 278, Toowoomba QLD. <a href="../privacy.html">Read the privacy policy</a>.</p>
 </footer>
 <script>
@@ -416,7 +426,7 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
   var OFFER_SUB = "Answer these three quick questions and I'll give you my first move if I were in your shoes.";
   var CONSULT_MIN = 20;
   // ---- fixed settings ----
-  var VERSION = "card-1.22";
+  var VERSION = "card-1.23";
   document.getElementById("yr").textContent = Math.max(2026, new Date(Date.now() + 36e6).getUTCFullYear());   // Brisbane year, turns over by itself on 1 January
   (function () {
     var el = document.querySelector(".sign");
@@ -674,9 +684,7 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
     }
   }
   var anyStart = false;
-  var heard = false;
   form.addEventListener("change", function (e) {
-    if (!heard) { heard = true; if (!document.querySelector(".bx.tapped")) replay(); }   // desktop: the first answer is the first click, so the arrow lands with its sound
     var t = e.target;
     if (!anyStart && t.name === "need") { anyStart = true; track("fm_card_start"); }
     if (t.name === "services") { state.services = Array.prototype.map.call(form.querySelectorAll('input[name=services]:checked'), function (x) { return x.value; }); return; }
@@ -843,10 +851,10 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
 </script>
 <script>
 // bx:js
-// Bullseye split 1.1: plays every .bx once after load; click or tap plays it again; window.fmBullseye.play(el) from script.
+// Bullseye split 1.2: plays every .bx once after load; click or tap plays it again; window.fmBullseye.play(el) from script.
 // data-spill on the .bx element changes what spills out (default "$"; data-spill="" for none).
-// Sound (optional): data-bx-sound="file.wav" on the body, made by strike_sounds.py, hit at 0.255 s. Browsers keep a page silent until the
-// first tap or key, so the arrow after load is silent; every arrow after a tap has it. It never plays late.
+// Sound (optional): data-bx-sound="file.wav" on the body, made by strike_sounds.py, hit at 0.255 s. On by itself with
+// the first arrow wherever the browser allows sound on load; where it doesn't (most phones), the first tap anywhere fires the arrow and sound.
 (function () {
   var NS = "http://www.w3.org/2000/svg", still = matchMedia("(prefers-reduced-motion: reduce)");
   function fill(el) {   // a fixed upward fan, so it looks the same every time; every third one takes the accent colour
@@ -865,7 +873,7 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
       g.appendChild(t);
     }
   }
-  var url = document.body.getAttribute("data-bx-sound"), AC = window.AudioContext || window.webkitAudioContext, ctx, raw, buf, live;
+  var url = document.body.getAttribute("data-bx-sound"), AC = window.AudioContext || window.webkitAudioContext, ctx, raw, buf, live, heard = false;
   function decode() {
     if (!ctx || !raw || buf) return;
     var r = raw; raw = null;
@@ -880,8 +888,8 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
     if (!url || !ctx || !buf || ctx.state !== "running" || parseFloat(getComputedStyle(el).getPropertyValue("--bx-pace")) !== 1) return;
     if (live) { try { live.stop(); } catch (e) {} }
     var s = ctx.createBufferSource(), g = ctx.createGain(), lead = wait - (ctx.outputLatency || 0);
-    s.buffer = buf; g.gain.value = 0.55; s.connect(g); g.connect(ctx.destination);
-    s.start(ctx.currentTime + Math.max(0, lead), Math.max(0, -lead)); live = s;
+    s.buffer = buf; g.gain.value = 0.41; s.connect(g); g.connect(ctx.destination);
+    s.start(ctx.currentTime + Math.max(0, lead), Math.max(0, -lead)); live = s; heard = true;
   }
   function play(el) {
     if (still.matches) return;
@@ -894,20 +902,27 @@ footer p { color: var(--muted); margin: 0 0 0.5rem; }
   }
   if (!AC || !window.fetch || still.matches) url = null;
   if (url) {
-    window.addEventListener("load", function () {
-      fetch(url).then(function (r) { if (!r.ok) throw new Error("sound"); return r.arrayBuffer(); }).then(function (a) { raw = a; decode(); }).catch(function () { url = null; });
-    });
+    fetch(url).then(function (r) { if (!r.ok) throw new Error("sound"); return r.arrayBuffer(); }).then(function (a) { raw = a; decode(); }).catch(function () { url = null; });
+    try { ctx = new AC(); } catch (e) { url = null; }   // runs by itself where the browser allows sound on load
     ["pointerup", "click", "keydown"].forEach(function (n) { document.addEventListener(n, wake, true); });
+    var tapped = false;
+    document.addEventListener("click", function (e) {   // still silent: the first tap anywhere fires it (links go where they go; the target has its own click)
+      if (heard || tapped || !url || (e.target.closest && e.target.closest("a, .bx"))) return;
+      var b = document.querySelector(".bx"); if (b) { tapped = true; play(b); }
+    });
   }
   Array.prototype.forEach.call(document.querySelectorAll(".bx"), function (el) {
     fill(el);
-    el.addEventListener("click", function () { el.classList.add("tapped"); play(el); });
+    el.addEventListener("click", function () { play(el); });
     if (still.matches) return;
     // Arm after load (armed earlier it can sit at frame 0 in Chrome and Edge); after 2.5 s give up and show the finished picture.
     el.classList.add("pre");
     var armed = false, arm = function (go) {
       if (armed) return; armed = true;
-      requestAnimationFrame(function () { requestAnimationFrame(function () { el.classList.remove("pre"); if (go) el.classList.add("go"); }); });
+      var n = 0; (function wait() {   // sound allowed but still loading: hold the arrow up to 0.6 s for it
+        if (go && url && ctx && ctx.state === "running" && !buf && n++ < 30) { setTimeout(wait, 20); return; }
+        requestAnimationFrame(function () { requestAnimationFrame(function () { el.classList.remove("pre"); if (go) { el.classList.add("go"); sound(el, parseFloat(getComputedStyle(el).getPropertyValue("--bx-start")) || 0); } }); });
+      })();
     };
     if (document.readyState === "complete") arm(true); else window.addEventListener("load", function () { arm(true); });
     setTimeout(function () { arm(false); }, 2500);
