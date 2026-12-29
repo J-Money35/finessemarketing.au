@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Hewitt;John;;;
+FN:John Hewitt
+ORG:Finesse Marketing
+TITLE:Director
+TEL;TYPE=CELL,VOICE:+61402203092
+EMAIL;TYPE=INTERNET,WORK:john@finessemarketing.au
+URL:https://finessemarketing.au/
+NOTE:Website and marketing\, Toowoomba. We met and I scanned your card.
+END:VCARD
